@@ -36,6 +36,9 @@ jobs:
         with:
           python-version: '3.10'
 
+      - name: Install Python verification dependencies
+        run: pip install numpy
+
       - name: Run privacy & copyright check
         run: python scripts/check_privacy.py
 
