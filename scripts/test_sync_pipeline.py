@@ -21,6 +21,60 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 LIVE_STUDY_HQ = Path(r"d:\CFA STUDY MATERIAL-20261031T102634Z-1-001\STUDY_HQ")
 SYNC_SCRIPT = REPO_ROOT / "scripts" / "sync_study_hq.py"
+PRIVACY_SCRIPT = REPO_ROOT / "scripts" / "check_privacy.py"
+
+
+def test_privacy_escaped_paths_regression() -> None:
+    """Verify check_privacy.py --root catches escaped backslashes in TS and JSON."""
+    assert PRIVACY_SCRIPT.is_file(), f"Privacy script not found: {PRIVACY_SCRIPT}"
+
+    with tempfile.TemporaryDirectory(prefix="cfa_privacy_test_") as tmp_root:
+        tmp_path = Path(tmp_root)
+        src_dir = tmp_path / "src"
+        src_dir.mkdir(parents=True, exist_ok=True)
+
+        # 1. Clean src/ok.json -> must exit 0
+        (src_dir / "ok.json").write_text(
+            json.dumps({"status": "ok", "note": "synthetic study hub data"}, indent=2),
+            encoding="utf-8",
+        )
+        ok_proc = subprocess.run(
+            [sys.executable, str(PRIVACY_SCRIPT), "--root", str(tmp_path)],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        assert ok_proc.returncode == 0, (
+            f"Expected check_privacy.py --root to pass on clean temp dir:\n{ok_proc.stdout}\n{ok_proc.stderr}"
+        )
+        assert "PRIVACY CHECK PASSED" in ok_proc.stdout
+
+        # 2. Canary src/leak.ts and src/leak.json with escaped backslashes -> must exit 1 and flag both
+        (src_dir / "leak.ts").write_text(
+            'export const leakedPath = "d:\\\\CFA STUDY MATERIAL\\\\secret";\n',
+            encoding="utf-8",
+        )
+        (src_dir / "leak.json").write_text(
+            '{"path": "C:\\\\Users\\\\gaura\\\\secret"}\n',
+            encoding="utf-8",
+        )
+        leak_proc = subprocess.run(
+            [sys.executable, str(PRIVACY_SCRIPT), "--root", str(tmp_path)],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        assert leak_proc.returncode == 1, (
+            f"Expected check_privacy.py --root to fail on escaped-backslash leaks:\n{leak_proc.stdout}\n{leak_proc.stderr}"
+        )
+        out_norm = leak_proc.stdout.replace("\\", "/")
+        assert "PRIVACY CHECK FAILED" in out_norm
+        assert "src/leak.ts" in out_norm, f"Expected src/leak.ts flagged in:\n{leak_proc.stdout}"
+        assert "src/leak.json" in out_norm, f"Expected src/leak.json flagged in:\n{leak_proc.stdout}"
 
 
 def main() -> int:
@@ -171,10 +225,13 @@ def main() -> int:
         assert ".pdf" not in raw_json_lower, "Found .pdf filename leak in generated JSON"
         assert "d:\\cfa study material" not in raw_json_lower, "Found local OS path leak in generated JSON"
 
+    test_privacy_escaped_paths_regression()
+
     print(
         "SYNC PIPELINE TEST PASSED: temp STUDY_HQ progression to Quant M9 verified "
         "(12 mistakes: 1 ACTIVE on M9, 11 CLEARED; M1-M8 completed, M9 in_progress, "
-        "M12 appendix; M9 formula synced; 0 pending/PDF leaks; live files untouched)."
+        "M12 appendix; M9 formula synced; 0 pending/PDF leaks; live files untouched) "
+        "+ privacy escaped-backslash regression passed."
     )
     return 0
 

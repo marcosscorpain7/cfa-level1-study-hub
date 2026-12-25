@@ -11,6 +11,7 @@ Validates that:
 
 from __future__ import annotations
 
+import argparse
 import base64
 import os
 import re
@@ -80,16 +81,26 @@ def extract_section3_filenames() -> list[str]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Validate repository privacy & copyright guardrails.")
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=REPO_ROOT,
+        help="Repository or target root directory to scan (default: repo root)",
+    )
+    args = parser.parse_args()
+    scan_root = args.root.resolve()
+
     violations: list[str] = []
     self_path = Path(__file__).resolve()
 
     # 1. Check for forbidden binary files anywhere in the repository
-    for root, dirs, files in os.walk(REPO_ROOT):
+    for root, dirs, files in os.walk(scan_root):
         dirs[:] = [d for d in dirs if d not in IGNORE_WALK_DIRS]
         for fname in files:
             fpath = Path(root) / fname
             if fpath.suffix.lower() in FORBIDDEN_EXTENSIONS:
-                violations.append(f"Forbidden binary file in repo: {fpath.relative_to(REPO_ROOT)}")
+                violations.append(f"Forbidden binary file in repo: {fpath.relative_to(scan_root)}")
 
     # Build signature list
     forbidden_tokens = decode_tokens(FALLBACK_B64_TOKENS) + decode_tokens(LOCAL_PATH_B64_TOKENS)
@@ -97,10 +108,10 @@ def main() -> int:
         if dynamic_tok not in forbidden_tokens:
             forbidden_tokens.append(dynamic_tok)
 
-    # 2. Collect files to scan (excluding scripts/check_privacy.py and sync_study_hq.py default path constant? Wait: check!)
+    # 2. Collect files to scan (excluding scripts/check_privacy.py itself)
     files_to_scan: list[Path] = []
     for rel_dir in SCAN_DIRS:
-        target_dir = REPO_ROOT / rel_dir
+        target_dir = scan_root / rel_dir
         if not target_dir.exists():
             continue
         for root, dirs, files in os.walk(target_dir):
@@ -111,12 +122,12 @@ def main() -> int:
                     files_to_scan.append(fpath)
 
     for rel_file in SCAN_FILES:
-        fpath = REPO_ROOT / rel_file
+        fpath = scan_root / rel_file
         if fpath.is_file():
             files_to_scan.append(fpath)
 
     # Also scan any tracked/root .ts/.tsx/.json/.html files
-    for root, dirs, files in os.walk(REPO_ROOT):
+    for root, dirs, files in os.walk(scan_root):
         dirs[:] = [d for d in dirs if d not in IGNORE_WALK_DIRS]
         for fname in files:
             fpath = Path(root) / fname
@@ -134,9 +145,10 @@ def main() -> int:
             violations.append(f"Could not read {fpath}: {exc}")
             continue
 
-        rel = fpath.relative_to(REPO_ROOT)
+        content_unescaped = content_lower.replace("\\\\", "\\")
+        rel = fpath.relative_to(scan_root)
         for token in forbidden_tokens:
-            if token in content_lower:
+            if token in content_lower or token in content_unescaped:
                 violations.append(f"Forbidden signature '{token}' found in {rel}")
 
         # Generic check for stray .pdf/.epub/.docx filename strings or paths in generated/app files
