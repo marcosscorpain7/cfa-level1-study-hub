@@ -1,0 +1,1793 @@
+{
+  "meta": {
+    "syncedAt": "2026-12-25T06:29:57Z",
+    "examDate": "2027-05-15",
+    "term": "CFA-27-05-LI",
+    "weeklyPace": "14–16 hrs/week",
+    "blackoutPeriod": {
+      "start": "2027-01-01",
+      "end": "2027-01-12",
+      "label": "Trip Break (12 days off)"
+    }
+  },
+  "progress": {
+    "currentPosition": "Step 13 (In Progress) — Quantitative Methods M8: Return & Risk of a Financial Portfolio — Q1 of 6",
+    "currentSubjectId": "quant",
+    "currentModuleCode": "m8",
+    "lastCompletedStep": "Step 12 — Quant M7B: Hypothesis Testing (5/6 = 83%)",
+    "spacedRepCurrent": 2,
+    "spacedRepTarget": 5,
+    "postTripWarmup": "Scheduled (after Jan 1 – Jan 12, 2027 trip)",
+    "lesPortalSync": "Complete (CFA-27-05-LI synced 2026-11-28)",
+    "checklist": [
+      {
+        "label": "Buy Physical TI BA II Plus / BA II Plus Professional",
+        "done": false,
+        "detail": "(Target: by mid-March 2027, at least 6–8 weeks before May 15, 2027 exam; currently using TI BA II Plus mobile app)"
+      },
+      {
+        "label": "Complete Financial Modeling PSM",
+        "done": false,
+        "detail": "(Target: Weeks 8–10, Feb 2027 — paired with Equities forecasting; mandatory for exam results)"
+      }
+    ],
+    "subjects": [
+      {
+        "order": 1,
+        "id": "quant",
+        "name": "Quantitative Methods",
+        "weight": "11% – 14%",
+        "targetDates": "Nov 28 – Dec 21",
+        "microLoopsDone": 11,
+        "qBankAnswered": 79,
+        "accuracyText": "87% (69/79; 1 pending recap)",
+        "accuracyPct": 87,
+        "correctCount": 69,
+        "totalCount": 79,
+        "pendingRecapCount": 1,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 2,
+        "id": "fsa",
+        "name": "Financial Statement Analysis",
+        "weight": "11% – 14%",
+        "targetDates": "Dec 22 – Dec 31 & Jan 13 – Jan 21 (excl. Jan 1–12 trip)",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 3,
+        "id": "corp-fin",
+        "name": "Corporate Finance",
+        "weight": "6% – 9%",
+        "targetDates": "Jan 22 – Jan 31",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 4,
+        "id": "equities",
+        "name": "Equities",
+        "weight": "11% – 14%",
+        "targetDates": "Feb 1 – Feb 21",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 5,
+        "id": "fixed-income",
+        "name": "Fixed Income",
+        "weight": "11% – 14%",
+        "targetDates": "Feb 22 – Mar 7",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 6,
+        "id": "derivatives",
+        "name": "Derivatives & Risk Management",
+        "weight": "6% – 9%",
+        "targetDates": "Mar 8 – Mar 14",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 7,
+        "id": "portfolio",
+        "name": "Portfolio Construction",
+        "weight": "8% – 12%",
+        "targetDates": "Mar 15 – Mar 24",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 8,
+        "id": "economics",
+        "name": "Economics",
+        "weight": "6% – 9%",
+        "targetDates": "Mar 25 – Mar 30",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 9,
+        "id": "alts",
+        "name": "Alternative Investments",
+        "weight": "6% – 9%",
+        "targetDates": "Mar 31 – Apr 4",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      },
+      {
+        "order": 10,
+        "id": "ethics",
+        "name": "Ethical & Professional Standards",
+        "weight": "10% – 15%",
+        "targetDates": "Apr 5 – Apr 18",
+        "microLoopsDone": 0,
+        "qBankAnswered": 0,
+        "accuracyText": "—",
+        "accuracyPct": null,
+        "correctCount": null,
+        "totalCount": null,
+        "pendingRecapCount": 0,
+        "cumulativeTestStatus": "Pending"
+      }
+    ],
+    "mocks": [
+      {
+        "mockNumber": 1,
+        "source": "Premium Mock 1 / 2027 LES",
+        "dateTaken": "—",
+        "session1Pct": "—",
+        "session2Pct": "—",
+        "overallPct": "—",
+        "weakTopics": "—"
+      },
+      {
+        "mockNumber": 2,
+        "source": "Premium Mock 2 / 2027 LES",
+        "dateTaken": "—",
+        "session1Pct": "—",
+        "session2Pct": "—",
+        "overallPct": "—",
+        "weakTopics": "—"
+      },
+      {
+        "mockNumber": 3,
+        "source": "Premium Mock 3",
+        "dateTaken": "—",
+        "session1Pct": "—",
+        "session2Pct": "—",
+        "overallPct": "—",
+        "weakTopics": "—"
+      },
+      {
+        "mockNumber": 4,
+        "source": "Premium Mock 4",
+        "dateTaken": "—",
+        "session1Pct": "—",
+        "session2Pct": "—",
+        "overallPct": "—",
+        "weakTopics": "—"
+      },
+      {
+        "mockNumber": 5,
+        "source": "Premium Mock 5",
+        "dateTaken": "—",
+        "session1Pct": "—",
+        "session2Pct": "—",
+        "overallPct": "—",
+        "weakTopics": "—"
+      },
+      {
+        "mockNumber": 6,
+        "source": "Premium Mock 6",
+        "dateTaken": "—",
+        "session1Pct": "—",
+        "session2Pct": "—",
+        "overallPct": "—",
+        "weakTopics": "—"
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "id": "2026-11-28-quant-m1a-step-1-q1",
+      "date": "2026-11-28",
+      "topicModuleRaw": "Quant M1A (Sec 1.02)",
+      "subjectId": "quant",
+      "moduleCode": "m1",
+      "subSection": "Sec 1.02",
+      "source": "Step 1 Q1",
+      "mistakeType": "Concept (Low-Confidence Guess)",
+      "rootCause": "Guessed B (-1.26%) without certainty; lock in: include cash dividends in Year 1 HPR (30%), compound multiplicatively with Year 2 (-25%), take square root minus 1",
+      "redoStatusRaw": "Cleared (Recap #1)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-11-28-quant-m1a-step-1-q4",
+      "date": "2026-11-28",
+      "topicModuleRaw": "Quant M1A (Sec 1.02)",
+      "subjectId": "quant",
+      "moduleCode": "m1",
+      "subSection": "Sec 1.02",
+      "source": "Step 1 Q4",
+      "mistakeType": "Formula / Wording Trap",
+      "rootCause": "Picked A (9.88%, continuous ln(1+EAR)) instead of B (10.00%, quarterly m=4). Use ICONV (EFF=10.3813, C/Y=4 -> CPT NOM) or 4*((1.103813)^(1/4)-1)",
+      "redoStatusRaw": "Cleared (Redo 1)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-11-28-quant-m1a-step-1-q6",
+      "date": "2026-11-28",
+      "topicModuleRaw": "Quant M1A (Sec 1.02)",
+      "subjectId": "quant",
+      "moduleCode": "m1",
+      "subSection": "Sec 1.02",
+      "source": "Step 1 Q6",
+      "mistakeType": "Formula / Wording Trap",
+      "rootCause": "Picked A (12.00%, total continuous return) instead of C (12.75%, discrete HPR = e^0.12 - 1). Always convert summed log returns back via e^r - 1 when discrete HPR is asked",
+      "redoStatusRaw": "Cleared (Redo 2)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-03-quant-m2-step-3-q1",
+      "date": "2026-12-03",
+      "topicModuleRaw": "Quant M2 (Sec 2.02)",
+      "subjectId": "quant",
+      "moduleCode": "m2",
+      "subSection": "Sec 2.02",
+      "source": "Step 3 Q1",
+      "mistakeType": "Wording Trap",
+      "rootCause": "Picked B (6.14%, using ^4 = 360/90) instead of C (6.22%, using ^(365/90)). Always check whether the question specifies a 365-day year vs. 360-day year",
+      "redoStatusRaw": "Cleared (Recap #1)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-04-quant-m3-step-4-q2",
+      "date": "2026-12-04",
+      "topicModuleRaw": "Quant M3 (Sec 3.02)",
+      "subjectId": "quant",
+      "moduleCode": "m3",
+      "subSection": "Sec 3.02",
+      "source": "Step 4 Q2",
+      "mistakeType": "Wording Trap / Calc",
+      "rootCause": "Calculated TWRR (A: 13.65%) when question asked for MWRR (C: 18.06%). For MWRR use CF worksheet: CF0=-100, C01=+4-96=-92, C02=+240+8=+248 -> IRR CPT",
+      "redoStatusRaw": "Cleared (Recap #1)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-06-quant-m4a-step-5-q6",
+      "date": "2026-12-06",
+      "topicModuleRaw": "Quant M4A (Sec 4.02)",
+      "subjectId": "quant",
+      "moduleCode": "m4",
+      "subSection": "Sec 4.02",
+      "source": "Step 5 Q6",
+      "mistakeType": "Concept / Timeline Trap",
+      "rootCause": "Picked C ($60.00 = V3) instead of B ($45.08 = V0). For a perpetuity starting at t=4, D/r gives V3 (one period before first payment), then discount back 3 periods: 60 / (1.10)^3 = $45.08",
+      "redoStatusRaw": "Cleared (Recap #2)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-08-quant-m5a-step-7-q1",
+      "date": "2026-12-08",
+      "topicModuleRaw": "Quant M5A (Sec 5.05)",
+      "subjectId": "quant",
+      "moduleCode": "m5",
+      "subSection": "Sec 5.05",
+      "source": "Step 7 Q1",
+      "mistakeType": "Formula / Errata Trap",
+      "rootCause": "Picked A (4.47%, divided by n=5) instead of B (5.00%, divided by n-1=4). On CFA exam, Sample Target Downside Deviation ALWAYS divides by total n-1 (not n, and not count of bad years)",
+      "redoStatusRaw": "Cleared (Redo 1)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-08-quant-m5a-step-7-q6",
+      "date": "2026-12-08",
+      "topicModuleRaw": "Quant M5A (Sec 5.02)",
+      "subjectId": "quant",
+      "moduleCode": "m5",
+      "subSection": "Sec 5.02",
+      "source": "Step 7 Q6",
+      "mistakeType": "Formula / Concept",
+      "rootCause": "Picked C (Portfolio Z, CV = 21/14 = 1.50) instead of B (Portfolio Y, CV = 12/10 = 1.20). CV = s / mean; lower CV = less risk per unit of return",
+      "redoStatusRaw": "Cleared (Redo 2)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-13-quant-m6a-step-9-q3",
+      "date": "2026-12-13",
+      "topicModuleRaw": "Quant M6A (Prob. Variance)",
+      "subjectId": "quant",
+      "moduleCode": "m6",
+      "subSection": "M6A",
+      "source": "Step 9 Q3",
+      "mistakeType": "Formula / Wording Trap",
+      "rootCause": "Picked B (8.83%, divided probability-weighted variance 156 by n-1=2) instead of A (12.49%, sqrt(156)). When outcomes are ALREADY weighted by probabilities summing to 1, NEVER divide by n or n-1!",
+      "redoStatusRaw": "Cleared (Recap #2)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-20-quant-m6b-step-10-q5",
+      "date": "2026-12-20",
+      "topicModuleRaw": "Quant M6B (Lognormal)",
+      "subjectId": "quant",
+      "moduleCode": "m6",
+      "subSection": "M6B",
+      "source": "Step 10 Q5",
+      "mistakeType": "Concept / Wording Trap",
+      "rootCause": "First wrote C (correct) then switched to B (reversed returns & prices). Anchor: stock RETURNS can be negative -> Normal; stock PRICES stop at $0 (limited liability) -> Lognormal (bounded at 0, right-skewed)",
+      "redoStatusRaw": "Cleared (Recap #2)",
+      "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-25-quant-m7b-step-12-q1",
+      "date": "2026-12-25",
+      "topicModuleRaw": "Quant M7B (One-Sample t-Test)",
+      "subjectId": "quant",
+      "moduleCode": "m7",
+      "subSection": "M7B",
+      "source": "Step 12 Q1",
+      "mistakeType": "Formula / Calc",
+      "rootCause": "Picked C (t=0.33, divided 0.60% by raw s=1.80%) instead of A (t=2.00 > 1.690, Reject H0). Always divide s by sqrt(n) to get Standard Error first: SE = 1.80%/sqrt(36) = 0.30%, then t = 0.60%/0.30% = 2.00!",
+      "redoStatusRaw": "Pending Recap",
+      "status": "ACTIVE"
+    }
+  ],
+  "curriculum": [
+    {
+      "order": 1,
+      "id": "quant",
+      "name": "Quantitative Methods",
+      "coursePath": "/courses/2305",
+      "weight": "11% – 14%",
+      "roadmapPhase": "W1 – W3; W19 – W22",
+      "modules": [
+        {
+          "id": "quant-m1",
+          "subjectId": "quant",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Returns of Financial Assets and Instruments",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "11:36 – 2:07:39 (LM1 Parts 1–2, skip Break 1:18:40–1:39:51)",
+          "alignmentNotes": "Old LM1 was split into 2027 Modules 1, 2 & 3 (check Module 1 LOS: returns, required return, risk premia, inflation)",
+          "losList": [
+            "describe, compare, and interpret returns (Section 1.02: Total Return; Arithmetic and Geometric Holding Period Return; Compounding: Daily, Monthly, Quarterly, and Annual Returns; Continuous Compounding)",
+            "describe, compare, and interpret required rates of return, risk-free rates, risk premia, and inflation (Section 1.03: The Required Rate of Return; Excess Returns; Real Returns; Gross and Net Return; Pre-Tax and After-Tax Nominal Return; Leveraged Returns)"
+          ]
+        },
+        {
+          "id": "quant-m2",
+          "subjectId": "quant",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Types of Financial Returns",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "11:36 – 2:07:39 (LM1 Parts 1–2)",
+          "alignmentNotes": "Covers asset/instrument/indicator return types (watch alongside Module 1 segment + verify in 2027 LES)"
+        },
+        {
+          "id": "quant-m3",
+          "subjectId": "quant",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Benchmarking Returns",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "11:36 – 2:07:39 (LM1 Parts 1–2)",
+          "alignmentNotes": "MWRR, TWRR, index calculation (verify index calculation details in 2027 LES)"
+        },
+        {
+          "id": "quant-m4",
+          "subjectId": "quant",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "The Time Value of Money in Finance",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "2:09:23 – 2:25:24 (LM2)",
+          "alignmentNotes": "Core + Equation Explorers 1–9 in 2027 LES (bonds, mortgages, equity, implied growth, forward rates, binomial trees)"
+        },
+        {
+          "id": "quant-m5",
+          "subjectId": "quant",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Statistical Characteristics of Asset Returns",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "2:25:31 – 3:53:44 (LM3 Parts 1–2, skip Break 2:48:51–3:03:59)",
+          "alignmentNotes": "Central tendency, dispersion, shape, covariance/correlation (use $n-1$ for sample target downside dev)"
+        },
+        {
+          "id": "quant-m6",
+          "subjectId": "quant",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Statistical Distributions for Financial Asset Prices and Returns",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "4:03:58 – 5:28:08 (LM4 Parts 1–2, skip Break 4:14:30–4:55:03)",
+          "alignmentNotes": "Reorganized: RVs, key distributions, conditional expectations, Bayesian updating"
+        },
+        {
+          "id": "quant-m7",
+          "subjectId": "quant",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Estimation and Hypothesis Testing",
+          "kind": "core",
+          "status": "completed",
+          "finTreeTimestamp": "5:57:03 – 7:45:37 (LM7, LM8, LM9; skip Breaks 6:09:01–6:31:56 & Summary 7:17:47–7:23:10)",
+          "alignmentNotes": "Combines CLT/CIs/sampling + parametric & non-parametric hypothesis tests"
+        },
+        {
+          "id": "quant-m8",
+          "subjectId": "quant",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "The Return and Risk of a Financial Portfolio",
+          "kind": "core",
+          "status": "in_progress",
+          "finTreeTimestamp": "5:28:08 – 5:41:14 (LM5: Portfolio Mathematics)",
+          "alignmentNotes": "Portfolio stats, minimum-variance portfolio, efficient frontier, optimal portfolio"
+        },
+        {
+          "id": "quant-m9",
+          "subjectId": "quant",
+          "code": "m9",
+          "displayCode": "M9",
+          "title": "Simulation of Financial Asset Prices and Returns",
+          "kind": "core",
+          "status": "upcoming",
+          "finTreeTimestamp": "5:41:14 – 5:57:03 (LM6: Simulation Methods)",
+          "alignmentNotes": "⚠️ Expanded in 2027 LES: Historical simulation, Bootstrapping, Monte Carlo (check 2027 LES directly)"
+        },
+        {
+          "id": "quant-m10",
+          "subjectId": "quant",
+          "code": "m10",
+          "displayCode": "M10",
+          "title": "Applications of Simple Linear Regression in Finance",
+          "kind": "core",
+          "status": "upcoming",
+          "finTreeTimestamp": "8:01:11 – 8:45:20 (Simple Linear Regression)",
+          "alignmentNotes": "Estimation, limitations, prediction, and CAPM evaluation"
+        },
+        {
+          "id": "quant-m11",
+          "subjectId": "quant",
+          "code": "m11",
+          "displayCode": "M11",
+          "title": "Introduction to Financial Data Science",
+          "kind": "core",
+          "status": "upcoming",
+          "finTreeTimestamp": "Not in 2026 Video",
+          "alignmentNotes": "🔴 2027 LES Only — read & drill directly in 2027 CFA LES (Financial Data Science / AI / LLMs)"
+        },
+        {
+          "id": "quant-m12",
+          "subjectId": "quant",
+          "code": "m12",
+          "displayCode": "M12",
+          "title": "Appendices A–E",
+          "kind": "appendix",
+          "status": "upcoming",
+          "alignmentNotes": "Reference tables / distributions"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "fsa",
+      "name": "Financial Statement Analysis",
+      "coursePath": "/courses/2308",
+      "weight": "11% – 14%",
+      "roadmapPhase": "W4; W5 – W7",
+      "modules": [
+        {
+          "id": "fsa-m1",
+          "subjectId": "fsa",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Introduction to Financial Statement Analysis",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m2",
+          "subjectId": "fsa",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Analyzing Income Statements",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m3",
+          "subjectId": "fsa",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Analyzing Balance Sheets",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m4",
+          "subjectId": "fsa",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Analyzing Statements of Cash Flows I",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m5",
+          "subjectId": "fsa",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Analyzing Statements of Cash Flows II",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m6",
+          "subjectId": "fsa",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Analysis of Inventories",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m7",
+          "subjectId": "fsa",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Analysis of Long-Term Assets",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m8",
+          "subjectId": "fsa",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "Topics in Long-Term Liabilities and Equity",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m9",
+          "subjectId": "fsa",
+          "code": "m9",
+          "displayCode": "M9",
+          "title": "Analysis of Income Taxes",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m10",
+          "subjectId": "fsa",
+          "code": "m10",
+          "displayCode": "M10",
+          "title": "Financial Reporting Quality",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m11",
+          "subjectId": "fsa",
+          "code": "m11",
+          "displayCode": "M11",
+          "title": "Financial Analysis Techniques",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fsa-m12",
+          "subjectId": "fsa",
+          "code": "m12",
+          "displayCode": "M12",
+          "title": "Introduction to Financial Statement Modeling",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "corp-fin",
+      "name": "Corporate Finance",
+      "coursePath": "/courses/2307",
+      "weight": "6% – 9%",
+      "roadmapPhase": "W5 – W7",
+      "modules": [
+        {
+          "id": "corp-fin-m1",
+          "subjectId": "corp-fin",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Organizational Forms, Corporate Issuer Features, and Ownership",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "corp-fin-m2",
+          "subjectId": "corp-fin",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Investors and Other Stakeholders",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "corp-fin-m3",
+          "subjectId": "corp-fin",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "corp-fin-m4",
+          "subjectId": "corp-fin",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Working Capital and Liquidity",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "corp-fin-m5",
+          "subjectId": "corp-fin",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Capital Investments and Capital Allocation",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "corp-fin-m6",
+          "subjectId": "corp-fin",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Capital Structure",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "corp-fin-m7",
+          "subjectId": "corp-fin",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Business Models",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": "equities",
+      "name": "Equities",
+      "coursePath": "/courses/2309",
+      "weight": "11% – 14%",
+      "roadmapPhase": "W8 – W10",
+      "modules": [
+        {
+          "id": "equities-m1",
+          "subjectId": "equities",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Equity Instrument Features",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m2",
+          "subjectId": "equities",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Equity Jurisdictions, Classes, and the Voting Process",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m3",
+          "subjectId": "equities",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Equity Issuance and Trading",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m4",
+          "subjectId": "equities",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Sources of Equity Returns",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m5",
+          "subjectId": "equities",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Introduction to Equity Valuation",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m6",
+          "subjectId": "equities",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Discounted Cash Flow (DCF) and Growth Models",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m7",
+          "subjectId": "equities",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Relative Value Equity Valuation Approaches",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m8",
+          "subjectId": "equities",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "Financial Statement Forecasting in Equity Valuation",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m9",
+          "subjectId": "equities",
+          "code": "m9",
+          "displayCode": "M9",
+          "title": "Industry and Competitive Analysis",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m10",
+          "subjectId": "equities",
+          "code": "m10",
+          "displayCode": "M10",
+          "title": "Company Analysis: Past, Present, and Future",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m11",
+          "subjectId": "equities",
+          "code": "m11",
+          "displayCode": "M11",
+          "title": "Equity Analyst Research Reports",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "equities-m12",
+          "subjectId": "equities",
+          "code": "m12",
+          "displayCode": "M12",
+          "title": "The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "fixed-income",
+      "name": "Fixed Income",
+      "coursePath": "/courses/2310",
+      "weight": "11% – 14%",
+      "roadmapPhase": "W11 – W13",
+      "modules": [
+        {
+          "id": "fixed-income-m1",
+          "subjectId": "fixed-income",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Fixed-Income Instrument Features",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m2",
+          "subjectId": "fixed-income",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Fixed-Income Cash Flows and Types",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m3",
+          "subjectId": "fixed-income",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Fixed-Income Issuance and Trading",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m4",
+          "subjectId": "fixed-income",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Fixed-Income Markets for Corporate Issuers",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m5",
+          "subjectId": "fixed-income",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Fixed-Income Markets for Government Issuers",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m6",
+          "subjectId": "fixed-income",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Fixed-Income Bond Valuation: Prices and Yields",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m7",
+          "subjectId": "fixed-income",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m8",
+          "subjectId": "fixed-income",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m9",
+          "subjectId": "fixed-income",
+          "code": "m9",
+          "displayCode": "M9",
+          "title": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m10",
+          "subjectId": "fixed-income",
+          "code": "m10",
+          "displayCode": "M10",
+          "title": "Interest Rate Risk and Return",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m11",
+          "subjectId": "fixed-income",
+          "code": "m11",
+          "displayCode": "M11",
+          "title": "Yield-Based Bond Duration Measures and Properties",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m12",
+          "subjectId": "fixed-income",
+          "code": "m12",
+          "displayCode": "M12",
+          "title": "Yield-Based Bond Convexity and Portfolio Properties",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m13",
+          "subjectId": "fixed-income",
+          "code": "m13",
+          "displayCode": "M13",
+          "title": "Curve-Based and Empirical Fixed-Income Risk Measures",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m14",
+          "subjectId": "fixed-income",
+          "code": "m14",
+          "displayCode": "M14",
+          "title": "Credit Risk",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m15",
+          "subjectId": "fixed-income",
+          "code": "m15",
+          "displayCode": "M15",
+          "title": "Credit Analysis for Government Issuers",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m16",
+          "subjectId": "fixed-income",
+          "code": "m16",
+          "displayCode": "M16",
+          "title": "Credit Analysis for Corporate Issuers",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m17",
+          "subjectId": "fixed-income",
+          "code": "m17",
+          "displayCode": "M17",
+          "title": "Fixed-Income Securitization",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m18",
+          "subjectId": "fixed-income",
+          "code": "m18",
+          "displayCode": "M18",
+          "title": "Asset-Backed Security (ABS) Instrument and Market Features",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "fixed-income-m19",
+          "subjectId": "fixed-income",
+          "code": "m19",
+          "displayCode": "M19",
+          "title": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "id": "derivatives",
+      "name": "Derivatives & Risk Management",
+      "coursePath": "/courses/2311",
+      "weight": "6% – 9%",
+      "roadmapPhase": "W11 – W13",
+      "modules": [
+        {
+          "id": "derivatives-m1",
+          "subjectId": "derivatives",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Derivative Instrument and Derivative Market Features",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m2",
+          "subjectId": "derivatives",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Forward Commitment and Contingent Claim Features and Instruments",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m3",
+          "subjectId": "derivatives",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m4",
+          "subjectId": "derivatives",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m5",
+          "subjectId": "derivatives",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m6",
+          "subjectId": "derivatives",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Pricing and Valuation of Futures Contracts",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m7",
+          "subjectId": "derivatives",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Pricing and Valuation of Interest Rate and Other Swaps",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m8",
+          "subjectId": "derivatives",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "Pricing and Valuation of Options",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m9",
+          "subjectId": "derivatives",
+          "code": "m9",
+          "displayCode": "M9",
+          "title": "Option Replication Using Put–Call Parity",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "derivatives-m10",
+          "subjectId": "derivatives",
+          "code": "m10",
+          "displayCode": "M10",
+          "title": "Valuing a Derivative Using a One-Period Binomial Model",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "portfolio",
+      "name": "Portfolio Construction",
+      "coursePath": "/courses/2313",
+      "weight": "8% – 12%",
+      "roadmapPhase": "W14 – W16",
+      "modules": [
+        {
+          "id": "portfolio-m1",
+          "subjectId": "portfolio",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Portfolio Risk and Return: Part I",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "portfolio-m2",
+          "subjectId": "portfolio",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Portfolio Risk and Return: Part II",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "portfolio-m3",
+          "subjectId": "portfolio",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Portfolio Management: An Overview",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "portfolio-m4",
+          "subjectId": "portfolio",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Basics of Portfolio Planning and Construction",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "portfolio-m5",
+          "subjectId": "portfolio",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "The Behavioral Biases of Individuals",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "portfolio-m6",
+          "subjectId": "portfolio",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Introduction to Risk Management",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "id": "economics",
+      "name": "Economics",
+      "coursePath": "/courses/2306",
+      "weight": "6% – 9%",
+      "roadmapPhase": "W14 – W16",
+      "modules": [
+        {
+          "id": "economics-m1",
+          "subjectId": "economics",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "The Firm and Market Structures",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m2",
+          "subjectId": "economics",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Understanding Business Cycles",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m3",
+          "subjectId": "economics",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Fiscal Policy",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m4",
+          "subjectId": "economics",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Monetary Policy",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m5",
+          "subjectId": "economics",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Introduction to Geopolitics",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m6",
+          "subjectId": "economics",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "International Trade",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m7",
+          "subjectId": "economics",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Capital Flows and the FX Market",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "economics-m8",
+          "subjectId": "economics",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "Exchange Rate Calculations",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "id": "alts",
+      "name": "Alternative Investments",
+      "coursePath": "/courses/2312",
+      "weight": "6% – 9%",
+      "roadmapPhase": "W14 – W16",
+      "modules": [
+        {
+          "id": "alts-m1",
+          "subjectId": "alts",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Alternative Investment Features, Methods, and Structures",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "alts-m2",
+          "subjectId": "alts",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Alternative Investment Performance and Returns",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "alts-m3",
+          "subjectId": "alts",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Investments in Private Capital: Equity and Debt",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "alts-m4",
+          "subjectId": "alts",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Real Estate and Infrastructure",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "alts-m5",
+          "subjectId": "alts",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Natural Resources",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "alts-m6",
+          "subjectId": "alts",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Hedge Funds",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "alts-m7",
+          "subjectId": "alts",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Introduction to Digital Assets",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "id": "ethics",
+      "name": "Ethical & Professional Standards",
+      "coursePath": "/courses/2314",
+      "weight": "10% – 15%",
+      "roadmapPhase": "W17 – W18",
+      "modules": [
+        {
+          "id": "ethics-m1",
+          "subjectId": "ethics",
+          "code": "m1",
+          "displayCode": "M1",
+          "title": "Ethics and Trust in the Investment Profession",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m2",
+          "subjectId": "ethics",
+          "code": "m2",
+          "displayCode": "M2",
+          "title": "Code of Ethics and Standards of Professional Conduct",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m3",
+          "subjectId": "ethics",
+          "code": "m3",
+          "displayCode": "M3",
+          "title": "Guidance for Standard I: Professionalism",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m4",
+          "subjectId": "ethics",
+          "code": "m4",
+          "displayCode": "M4",
+          "title": "Guidance for Standard II: Integrity of Capital Markets",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m5",
+          "subjectId": "ethics",
+          "code": "m5",
+          "displayCode": "M5",
+          "title": "Guidance for Standard III: Duties to Clients",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m6",
+          "subjectId": "ethics",
+          "code": "m6",
+          "displayCode": "M6",
+          "title": "Guidance for Standard IV: Duties to Employers",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m7",
+          "subjectId": "ethics",
+          "code": "m7",
+          "displayCode": "M7",
+          "title": "Guidance for Standard V: Investment Analysis, Recommendations, and Actions",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m8",
+          "subjectId": "ethics",
+          "code": "m8",
+          "displayCode": "M8",
+          "title": "Guidance for Standard VI: Conflicts of Interest",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m9",
+          "subjectId": "ethics",
+          "code": "m9",
+          "displayCode": "M9",
+          "title": "Guidance for Standard VII: Responsibilities as a CFA Institute Member or CFA Candidate",
+          "kind": "core",
+          "status": "upcoming"
+        },
+        {
+          "id": "ethics-m10",
+          "subjectId": "ethics",
+          "code": "m10",
+          "displayCode": "M10",
+          "title": "Application of the Code and Standards: Level I",
+          "kind": "core",
+          "status": "upcoming"
+        }
+      ]
+    }
+  ],
+  "formulaPlaybook": {
+    "tiSetup": [
+      "Decimal Places (4 or 9 floating):",
+      "Press 2nd → . (FORMAT) → type 4 (or 9 for floating) → ENTER. (Tip: 9 avoids intermediate rounding traps; display shows up to 9 decimals as needed.)",
+      "Payments per Year (P/Y = 1, C/Y = 1):",
+      "Press 2nd → I/Y (P/Y) → 1 → ENTER → ↓ → verify C/Y = 1 → 2nd → CPT (QUIT).",
+      "Rule: Keep P/Y = 1 permanently and manually adjust N and I/Y per compounding period—this prevents 90% of TVM exam errors.",
+      "Calculation Method (AOS Algebraic Operating System):",
+      "Press 2nd → . (FORMAT) → press ↑ once. If it says CHN, press 2nd → ENTER (SET) to switch to AOS (respects standard PEMDAS order of operations).",
+      "Always Clear Registers Before Starting a New Problem:",
+      "TVM row (N, I/Y, PV, PMT, FV): 2nd → FV (CLR TVM)",
+      "Cash Flow (CF) & Stats (DATA/STAT) worksheets: 2nd → CE|C (CLR WORK) while inside the worksheet",
+      "Sign convention: Cash outflows = negative (+/-), cash inflows = positive."
+    ],
+    "entries": [
+      {
+        "moduleKey": "quant-m1a",
+        "subjectId": "quant",
+        "moduleCode": "m1",
+        "heading": "M1A: Financial Returns & Compounding (Section 1.02, LOS 1)",
+        "bullets": [
+          "**Holding Period Return (HPR / Total Return):**",
+          "Multi-period compounded HPR: $(1 + \\text{HPR}) = (1 + R_1)(1 + R_2)\\cdots(1 + R_N)$",
+          "**Arithmetic Mean ($\\bar{R}_A$) vs. Geometric Mean ($\\bar{R}_G$):**",
+          "$\\bar{R}_A = \\frac{\\sum R_i}{N}$ → best unbiased estimate for a **single future period**",
+          "$\\bar{R}_G = \\left[\\prod_{i=1}^N (1 + R_i)\\right]^{1/N} - 1$ → measures **actual multi-period compounded growth**",
+          "Always $\\bar{R}_G \\le \\bar{R}_A$ (equality only when all returns are identical; gap widens with volatility = *volatility drag*, approx. $\\bar{R}_G \\approx \\bar{R}_A - \\frac{\\sigma^2}{2}$)",
+          "**TI BA II Plus (Geometric Mean):** Multiply growth factors `(1+R_1) × (1+R_2) ... =`, then `y^x` → `( 1 ÷ N )` → `=` → `- 1 =`",
+          "**Stated Annual Rate ($r_s$) vs. Effective Annual Rate (EAR):**",
+          "$\\text{EAR} = \\left(1 + \\frac{r_s}{m}\\right)^m - 1$",
+          "**TI BA II Plus (`ICONV` worksheet):** `2nd` → `2` (`ICONV`) → enter `NOM` (`r_s` as %, e.g. `8` not `0.08`) → `ENTER` → `↓` → `↓` → enter `C/Y` (`m`) → `ENTER` → `↑` → `CPT` (`EFF`)",
+          "**Continuous Compounding & Log Returns:**",
+          "$\\text{EAR} = e^{r_s} - 1$",
+          "Continuously compounded return: $r_{0,T} = \\ln(1 + \\text{HPR}) = \\ln\\left(\\frac{S_T}{S_0}\\right)$",
+          "Time-additivity: $r_{0,2} = r_{0,1} + r_{1,2}$",
+          "**TI BA II Plus:** For EAR, enter `r_s` as decimal → `2nd` → `LN` ($e^x$) → `- 1 =`. For log return, enter `(1 + HPR)` → `LN`."
+        ],
+        "latexExpressions": [
+          "\\text{HPR} = \\frac{P_1 - P_0 + CF_1}{P_0} = \\frac{P_1 + CF_1}{P_0} - 1"
+        ]
+      },
+      {
+        "moduleKey": "quant-m1b",
+        "subjectId": "quant",
+        "moduleCode": "m1",
+        "heading": "M1B: Common Return Measures (Section 1.03, LOS 2)",
+        "bullets": [
+          "**Required Rate of Return & Risk Premia:**",
+          "**Excess Return:** $R_{\\text{excess}} = R_i - R_{\\text{RF}}$ (reward above risk-free rate)",
+          "**Nominal vs. Real Return (Exact Fisher Equation):**",
+          "*CFA Exam Rule:* Always use the **exact** multiplicative Fisher equation (not $r_{\\text{nom}} - \\pi$) unless a question explicitly asks for the approximation.",
+          "**Gross vs. Net Return:**",
+          "**Gross Return:** Before management/admin fees (measures investment skill).",
+          "**Net Return:** After management/admin fees (what the investor actually keeps; commissions/trading costs are already deducted in *both*).",
+          "**Pre-Tax vs. After-Tax Nominal Return:**",
+          "*Watch out:* Real after-tax return combines both: $\\frac{1 + r_{\\text{pre-tax}}(1 - t)}{1 + \\pi} - 1$ (taxes are paid on **nominal** gains, then inflation erodes what's left!).",
+          "**Leveraged Return:**",
+          "Magnifies **both** gains and losses when $R_P > r_D$ or $R_P < r_D$. ($V_B/V_E$ = borrowed funds / equity.)"
+        ],
+        "latexExpressions": [
+          "r = r_{\\text{RF}} + \\text{Inflation Premium} + \\text{Default/Liquidity/Maturity Risk Premia}",
+          "(1 + r_{\\text{nominal}}) = (1 + r_{\\text{real}})(1 + \\pi) \\implies r_{\\text{real}} = \\frac{1 + r_{\\text{nominal}}}{1 + \\pi} - 1",
+          "r_{\\text{after-tax}} = r_{\\text{pre-tax}} \\times (1 - t)",
+          "R_L = R_P + \\frac{V_B}{V_E}(R_P - r_D)"
+        ]
+      },
+      {
+        "moduleKey": "quant-m2",
+        "subjectId": "quant",
+        "moduleCode": "m2",
+        "heading": "M2: Types of Financial Returns (Section 2.02, 2027 LOS)",
+        "bullets": [
+          "**Annualizing Shorter / Longer Holding Period Returns:**",
+          "*Exam Rule:* Compounding is standard unless a question explicitly specifies a **simple** (non-compounded) annualized rate.",
+          "**Price Return vs. Total Return (Indexes & Assets):**",
+          "**Price Return** = $\\frac{P_1 - P_0}{P_0}$ (capital appreciation/loss only).",
+          "**Total Return** = Price Return + Income Yield (dividends/coupons). Headline indexes (e.g., S&P 500 Price Index) exclude dividends; Total Return indexes reinvest them.",
+          "**Domestic vs. Foreign Currency Return (FX Return):**",
+          "*Trap:* Don't just add $R_{\\text{FC}} + R_{\\text{FX}}$—you miss the cross-term $R_{\\text{FC}} \\times R_{\\text{FX}}$!",
+          "Make sure $R_{\\text{FX}}$ is quoted as **DC/FC** (domestic currency per 1 unit of foreign currency) so a rising quote = foreign currency appreciating."
+        ],
+        "latexExpressions": [
+          "R_{\\text{annual}} = (1 + R_{\\text{period}})^{c} - 1 \\quad \\text{where } c = \\frac{365}{\\text{days}} \\text{ or } \\frac{12}{\\text{months}} \\text{ or } \\frac{1}{\\text{years}}",
+          "(1 + R_{\\text{DC}}) = (1 + R_{\\text{FC}})(1 + R_{\\text{FX}}) \\implies R_{\\text{DC}} = (1 + R_{\\text{FC}})(1 + R_{\\text{FX}}) - 1"
+        ]
+      },
+      {
+        "moduleKey": "quant-m3",
+        "subjectId": "quant",
+        "moduleCode": "m3",
+        "heading": "M3: Benchmarking Returns (2027 Sections 3.02 & 3.03)",
+        "bullets": [
+          "**Money-Weighted Rate of Return (MWRR = IRR):**",
+          "Sensitive to the **size and timing** of client deposits/withdrawals → measures the **investor's** actual dollar-weighted experience.",
+          "**TI BA II Plus (`CF` worksheet):** `CF` → `2nd` → `CE|C` (`CLR WORK`) → `CF0` (`+/-` outflow) `ENTER` → `↓` → `C01` (net cash flow at $t=1$; `+/-` if net deposit, `+` if net withdrawal) `ENTER` → `↓` → `F01 = 1` → `↓` → `C02` (ending value + final cash flow) `ENTER` → `IRR` → **`CPT`**",
+          "**Time-Weighted Rate of Return (TWRR):**",
+          "Break into sub-periods **right before every external cash flow**; calculate HPR per unit/portfolio for each sub-period; compound geometrically.",
+          "**Insensitive** to cash flow timing → **CFA industry standard** for judging **portfolio manager** skill.",
+          "**MWRR vs. TWRR Direction Rule:**",
+          "Add cash **before** strong returns → **MWRR > TWRR**; add cash **before** weak/negative returns → **MWRR < TWRR**.",
+          "**Index Weighting Methods (Section 3.03):**",
+          "**Price-Weighted** (e.g., DJIA, Nikkei): Sum of prices ÷ Divisor. High-priced stocks dominate; stock splits require **adjusting the divisor** (new divisor keeps index value unchanged).",
+          "**Equal-Weighted**: Simple arithmetic average of constituent returns. Small-cap bias; requires **frequent rebalancing** as prices drift.",
+          "**Market-Cap-Weighted** (e.g., S&P 500): Weighted by price × float-adjusted shares. Large-cap/momentum tilt; **self-rebalancing** (no weight adjustment needed after price moves or splits)."
+        ],
+        "latexExpressions": [
+          "\\sum_{t=0}^T \\frac{CF_t}{(1 + \\text{MWRR})^t} = 0",
+          "\\text{TWRR}_{\\text{annual}} = \\left[(1 + R_1)(1 + R_2)\\cdots(1 + R_N)\\right]^{1/N} - 1"
+        ]
+      },
+      {
+        "moduleKey": "quant-m4a",
+        "subjectId": "quant",
+        "moduleCode": "m4",
+        "heading": "M4A: TVM in Fixed Income, Mortgages & Equity (2027 Sections 4.02–4.03)",
+        "bullets": [
+          "**TI BA II Plus TVM Rules (`N, I/Y, PV, PMT, FV`):**",
+          "Always press `2nd` → `FV` (`CLR TVM`) before each problem; keep `P/Y = 1`.",
+          "Match `N`, `I/Y`, and `PMT` to **compounding/payment frequency** (semiannual: `N × 2`, `I/Y ÷ 2`, `PMT ÷ 2`; monthly: `N × 12`, `I/Y ÷ 12`).",
+          "**Opposite signs:** `PV` and `FV`/`PMT` must have opposite signs (or `CPT` gives the opposite sign).",
+          "**Fixed-Income Bond Pricing & Implied Return (YTM):**",
+          "$\\text{Bond Price} = \\sum_{t=1}^N \\frac{\\text{PMT}}{(1+r)^t} + \\frac{\\text{FV}}{(1+r)^N}$",
+          "Sanity check: Coupon < YTM → **Discount** (< Par); Coupon > YTM → **Premium** (> Par).",
+          "**Implied Return (YTM):** Enter `N`, `PV` (negative price), `PMT`, `FV` (positive par) → `CPT` `I/Y` → **multiply by periods/year** (e.g., `× 2` if semiannual!).",
+          "**Amortizing Mortgages (`FV = 0`):**",
+          "Enter `N` (months), `I/Y` (annual rate ÷ 12), `PV` (loan principal), `FV = 0` → `CPT` `PMT`.",
+          "**TI BA II Plus `AMORT` (`2nd` → `PV`):** Set `P1`, `P2` → `↓` shows `BAL` (remaining principal), `PRN` (principal paid), `INT` (interest paid). Early payments are mostly **interest**; later payments mostly **principal**.",
+          "**Equity Valuation & Implied Return/Growth:**",
+          "**Perpetuity** (preferred stock / zero growth): $V_0 = \\frac{D}{r}$",
+          "**Gordon Growth Model (GGM):** $V_0 = \\frac{D_1}{r - g} = \\frac{D_0(1+g)}{r - g}$ *(requires $r > g$; watch **$D_0$ vs. $D_1$**!)*",
+          "**Implied Required Return:** $r = \\frac{D_1}{P_0} + g$ *(Dividend Yield + Capital Gains Yield)*",
+          "**Implied Growth Rate:** $g = r - \\frac{D_1}{P_0}$"
+        ],
+        "latexExpressions": [
+          "\\text{Bond Price} = \\sum_{t=1}^N \\frac{\\text{PMT}}{(1+r)^t} + \\frac{\\text{FV}}{(1+r)^N}",
+          "V_0 = \\frac{D}{r}",
+          "V_0 = \\frac{D_1}{r - g} = \\frac{D_0(1+g)}{r - g}",
+          "r = \\frac{D_1}{P_0} + g",
+          "g = r - \\frac{D_1}{P_0}"
+        ]
+      },
+      {
+        "moduleKey": "quant-m4b",
+        "subjectId": "quant",
+        "moduleCode": "m4",
+        "heading": "M4B: Cash Flow Additivity & No-Arbitrage (2027 Section 4.04)",
+        "bullets": [
+          "**Law of One Price (Cash Flow Additivity):** Two portfolios/strategies with identical future cash flows must have the exact same price today (no arbitrage).",
+          "**Implied Forward Interest Rate ($F_{1,1}$):**",
+          "**Implied Forward FX Rate (Covered Interest Rate Parity, `Price/Base` quote):**",
+          "*Rule:* The currency with the **higher** interest rate trades at a **forward discount** (so you can't earn risk-free interest carry).",
+          "**One-Period Binomial Option Pricing (No-Arbitrage):**",
+          "Up/down factors: $u = \\frac{S_u}{S_0}$, $d = \\frac{S_d}{S_0}$",
+          "Risk-neutral up-probability: $\\pi = \\frac{(1 + r_f) - d}{u - d}$ *(real-world up/down probabilities are NEVER used!)*",
+          "Option value today: $c_0 = \\frac{\\pi \\cdot c_u + (1 - \\pi) \\cdot c_d}{1 + r_f}$"
+        ],
+        "latexExpressions": [
+          "(1 + r_2)^2 = (1 + r_1)(1 + F_{1,1}) \\implies F_{1,1} = \\frac{(1 + r_2)^2}{1 + r_1} - 1",
+          "F_{\\text{P/B}} = S_{\\text{P/B}} \\times \\frac{1 + r_{\\text{Price}}}{1 + r_{\\text{Base}}}"
+        ]
+      },
+      {
+        "moduleKey": "quant-m5a",
+        "subjectId": "quant",
+        "moduleCode": "m5",
+        "heading": "M5A: Central Tendency & Dispersion (2027 Sections 5.02 & 5.05)",
+        "bullets": [
+          "**Trimmed Mean vs. Winsorized Mean (Outlier Control):**",
+          "*Trimmed Mean:* **Deletes** the top $x\\%$ and bottom $x\\%$ observations (reduces $n$).",
+          "*Winsorized Mean:* **Replaces** the extreme values with the nearest remaining interior values (keeps $n$ unchanged).",
+          "**Sample Standard Deviation (`Sx`) on TI BA II Plus:**",
+          "`2nd` → `7` (`DATA`) → `2nd` → `CE|C` (`CLR WORK`) → enter `X01`, `ENTER`, `↓` (leave `Y = 1`), `↓` `X02`... → `2nd` → `8` (`STAT`) → check `1-V` mode (if not, `2nd` → `ENTER` `SET` until `1-V`) → scroll to `Sx` (sample, $n-1$) vs. `σx` (population, $n$).",
+          "**Coefficient of Variation ($CV$):**",
+          "Measures **risk per unit of return** (lower = better when $\\bar{X} > 0$; invalid if $\\bar{X} \\le 0$).",
+          "**Sample Target Downside Deviation (*FinTree Video Errata Alert!*):**",
+          "Only square shortfalls **below target $B$** ($X_i < B$), **but divide by total $n - 1$** (not the count of bad observations, and not population $n$ as shown in the 2026 FinTree video!)."
+        ],
+        "latexExpressions": [
+          "CV = \\frac{s}{\\bar{X}}",
+          "s_{\\text{Target}} = \\sqrt{\\frac{\\sum_{X_i < B} (X_i - B)^2}{n - 1}}"
+        ]
+      },
+      {
+        "moduleKey": "quant-m5b",
+        "subjectId": "quant",
+        "moduleCode": "m5",
+        "heading": "M5B: Distribution Shape, Covariance & Correlation (2027 Sections 5.03 & 5.04)",
+        "bullets": [
+          "**Skewness (Asymmetry — \"Mean Chases the Tail\"):**",
+          "*Symmetrical (Skewness = 0):* $\\text{Mean} = \\text{Median} = \\text{Mode}$",
+          "*Positively / Right-Skewed (Skewness > 0, long right tail / big upside outliers):* $\\text{Mode} < \\text{Median} < \\text{Mean}$",
+          "*Negatively / Left-Skewed (Skewness < 0, long left tail / crash risk):* $\\text{Mean} < \\text{Median} < \\text{Mode}$",
+          "**Kurtosis & Excess Kurtosis (Tail Heaviness):**",
+          "Normal distribution baseline: **Total Kurtosis = 3**, **Excess Kurtosis = Kurtosis − 3 = 0** (*Mesokurtic*).",
+          "*Leptokurtic* (Excess Kurtosis > 0): **fatter tails** & sharper peak → higher extreme-loss/crash risk than normal.",
+          "*Platykurtic* (Excess Kurtosis < 0): **thinner tails** & flatter peak.",
+          "**Sample Covariance ($s_{XY}$) & Sample Correlation ($r_{XY}$):**",
+          "**TI BA II Plus (`DATA` / `STAT` `LIN` mode):** `2nd` → `7` (`DATA`) → `2nd` → `CE|C` (`CLR WORK`) → enter pairs `X01`, `Y01`, `X02`, `Y02`... → `2nd` → `8` (`STAT`) → ensure **`LIN`** mode (`2nd` → `ENTER` `SET` if needed) → scroll to `Sx`, `Sy`, and **`r`** (correlation), then compute $s_{XY} = r \\times S_x \\times S_y$.",
+          "**3 Correlation Limitations:** Only captures **linear** relationships (misses U-shapes); distorted by **outliers**; **spurious correlation** (correlation ≠ causation)."
+        ],
+        "latexExpressions": [
+          "s_{XY} = \\frac{\\sum_{i=1}^n (X_i - \\bar{X})(Y_i - \\bar{Y})}{n - 1}, \\qquad r_{XY} = \\frac{s_{XY}}{s_X \\cdot s_Y} \\quad (-1 \\le r_{XY} \\le +1)"
+        ]
+      },
+      {
+        "moduleKey": "quant-m6a",
+        "subjectId": "quant",
+        "moduleCode": "m6",
+        "heading": "M6A: Probability Foundations, Conditional Expectations & Bayes' Formula (2027 Module 6, Part 1)",
+        "bullets": [
+          "**Probability Axioms & Random Variables:**",
+          "$0 \\le P(E) \\le 1$, and for a mutually exclusive, exhaustive set of events, $\\sum P(E_i) = 1$.",
+          "**Discrete Random Variable:** countable outcomes; probability mass function $p(x) = P(X = x)$.",
+          "**Continuous Random Variable:** uncountably infinite outcomes on an interval; **Probability Density Function (PDF)** gives area = probability, so exact point probability $P(X = c) = 0$.",
+          "**Cumulative Distribution Function (CDF):** $F(x) = P(X \\le x)$ (works for both discrete and continuous variables).",
+          "**Combining Events (Multiplication & Addition Rules):**",
+          "**Multiplication Rule (Joint Probability):** $P(AB) = P(A \\mid B) \\cdot P(B) = P(B \\mid A) \\cdot P(A)$.",
+          "**Independent Events:** $P(A \\mid B) = P(A)$ and $P(AB) = P(A) \\cdot P(B)$. *(Warning: Mutually exclusive events with $P > 0$ are NEVER independent because if one happens, the other becomes $0$!)*",
+          "**Addition Rule:** $P(A \\text{ or } B) = P(A) + P(B) - P(AB)$. *(Only equals $P(A) + P(B)$ when mutually exclusive, i.e., $P(AB) = 0$.)*",
+          "**Probability-Weighted Expected Value & Variance:**",
+          "*Trap:* Do **NOT** divide by $n - 1$, and do **NOT** use TI BA II Plus `DATA`/`STAT` `1-V` `Sx` for unequal probabilities (that assumes equal $1/n$ weights).",
+          "**Total Probability Rule & Conditional Expectation:**",
+          "**Bayes' Formula (Updating Priors with New Evidence):**",
+          "**TI BA II Plus (`STO` / `RCL` precision trick):** Compute numerator $P(\\text{Info} \\mid \\text{Event}) \\times P(\\text{Event})$ → `STO 1`; add the other joint branches $P(\\text{Info} \\mid \\text{Not Event}) \\times P(\\text{Not Event})$ → `STO 2` ($= P(\\text{Info})$); compute `RCL 1 ÷ RCL 2 =` to avoid rounding errors."
+        ],
+        "latexExpressions": [
+          "E(X) = \\sum P(X_i) \\cdot X_i, \\qquad \\sigma^2(X) = \\sum P(X_i)\\bigl[X_i - E(X)\\bigr]^2",
+          "P(A) = \\sum_{i=1}^n P(A \\mid S_i) \\cdot P(S_i), \\qquad E(X) = \\sum_{i=1}^n E(X \\mid S_i) \\cdot P(S_i)",
+          "P(\\text{Event} \\mid \\text{Info}) = \\frac{P(\\text{Info} \\mid \\text{Event}) \\cdot P(\\text{Event})}{P(\\text{Info})}"
+        ]
+      },
+      {
+        "moduleKey": "quant-m6b",
+        "subjectId": "quant",
+        "moduleCode": "m6",
+        "heading": "M6B: Key Financial Distributions (2027 Module 6, Part 2)",
+        "bullets": [
+          "**Uniform Distributions:**",
+          "*Discrete Uniform:* $n$ equally likely outcomes $\\implies p(x) = 1/n$.",
+          "*Continuous Uniform $U(a, b)$:*",
+          "**Binomial Distribution $B(n, p)$:**",
+          "**TI BA II Plus `nCr` keystrokes:** `[n]` → `2nd` → `+` (`nCr`) → `[x]` → `=`",
+          "**Normal Distribution $N(\\mu, \\sigma^2)$ & Standard Normal ($Z$-Score):**",
+          "Skewness $= 0$, Total Kurtosis $= 3$, Excess Kurtosis $= 0$; Mean $=$ Median $=$ Mode.",
+          "**Must-Know Two-Tailed Confidence Intervals:** `68%` ($\\pm 1.00\\sigma$), `90%` ($\\pm 1.65\\sigma$), `95%` ($\\pm 1.96\\sigma$), `99%` ($\\pm 2.58\\sigma$).",
+          "**Symmetry:** $P(Z \\le -z) = P(Z \\ge +z) = 1 - N(z)$.",
+          "**Roy's Safety-First Criterion (`SF Ratio`):**",
+          "Choose the portfolio with the **highest** Safety-First Ratio (minimizes shortfall probability below threshold $R_L$).",
+          "**Lognormal Distribution:**",
+          "If continuously compounded return $r = \\ln(S_T / S_0)$ is Normally distributed, ending asset price $S_T = S_0 e^r$ follows a **Lognormal** distribution.",
+          "Bounded below at **`0`** (limited liability), **positively (right) skewed**; multi-period log-return volatility scales with the square root of time: $\\sigma_T = \\sigma \\sqrt{T}$."
+        ],
+        "latexExpressions": [
+          "f(x) = \\frac{1}{b - a}, \\qquad P(x_1 \\le X \\le x_2) = \\frac{x_2 - x_1}{b - a}, \\qquad F(x) = \\frac{x - a}{b - a} \\quad (a \\le x \\le b)",
+          "P(X = x) = \\binom{n}{x} p^x (1 - p)^{n - x}, \\qquad E(X) = np, \\qquad \\sigma^2(X) = np(1 - p)",
+          "Z = \\frac{X - \\mu}{\\sigma} \\quad \\text{and} \\quad X = \\mu + Z\\sigma",
+          "\\text{SF Ratio} = \\frac{E(R_P) - R_L}{\\sigma_P}, \\qquad P(R_P < R_L) = N(-\\text{SF Ratio})"
+        ]
+      },
+      {
+        "moduleKey": "quant-m7a",
+        "subjectId": "quant",
+        "moduleCode": "m7",
+        "heading": "M7A: Sampling, Central Limit Theorem & Confidence Intervals (2027 Module 7, Part 1)",
+        "bullets": [
+          "**Sampling Methods & Data Types:**",
+          "*Probability Sampling:* Simple Random, Systematic (every $k$-th item), **Stratified Random** (divide into subgroups/strata, sample proportionally — used in bond index replication), Cluster (pick whole clusters).",
+          "*Non-Probability Sampling:* Convenience, Judgmental.",
+          "*Data Types:* **Time-Series** (one entity over time), **Cross-Sectional** (many entities at one point in time), **Panel Data** (many entities over time).",
+          "**Central Limit Theorem (CLT):** For sufficiently large sample size ($n \\ge 30$) from any population with finite variance, the sampling distribution of the sample mean $\\bar{X}$ approaches $N(\\mu, \\sigma^2/n)$.",
+          "**Standard Error of the Sample Mean:**",
+          "*Square-Root-of-$n$ Law:* To cut Standard Error in **half**, **quadruple ($4\\times$)** the sample size $n$.",
+          "**Desirable Estimator Properties (U-E-C):** **U**nbiasedness ($E(\\hat{\\theta}) = \\theta$), **E**fficiency (smallest variance among unbiased estimators), **C**onsistency (converges to $\\theta$ as $n \\to \\infty$).",
+          "**Resampling:** **Bootstrap** (resample size $n$ **with** replacement) vs. **Jackknife** (omit 1 observation at a time **without** replacement).",
+          "**Confidence Interval (CI) for Population Mean:**",
+          "Use **$Z$** when population $\\sigma^2$ is **known** (Normal or $n \\ge 30$).",
+          "Use **Student's $t$ ($df = n - 1$)** whenever population $\\sigma^2$ is **unknown** (mandatory if $n < 30$ and Normal; preferred/conservative even when $n \\ge 30$).",
+          "**5 Financial Data Biases:** Data Snooping (overfitting — fix with out-of-sample test), Survivorship / Sample Selection (excludes failed funds), Look-Ahead (uses data not publicly available on trade date), Time-Period (too short/long window), Self-Selection / Reporting Bias."
+        ],
+        "latexExpressions": [
+          "\\sigma_{\\bar{X}} = \\frac{\\sigma}{\\sqrt{n}} \\quad (\\sigma \\text{ known}), \\qquad s_{\\bar{X}} = \\frac{s}{\\sqrt{n}} \\quad (\\sigma \\text{ unknown})",
+          "\\text{CI} = \\bar{X} \\pm \\text{Reliability Factor} \\times \\text{Standard Error}"
+        ]
+      },
+      {
+        "moduleKey": "quant-m7b",
+        "subjectId": "quant",
+        "moduleCode": "m7",
+        "heading": "M7B: Hypothesis Testing — Parametric & Non-Parametric (2027 Module 7, Part 2)",
+        "bullets": [
+          "**Hypotheses & Decision Rules:**",
+          "$H_0$ (Null Hypothesis) **ALWAYS** contains equality (`=`, `≤`, `≥`); $H_a$ (Alternative Hypothesis) **NEVER** contains equality (`≠`, `>`, `<`).",
+          "Reject $H_0$ if $|\\text{Test Stat}| > |\\text{Critical Value}|$ (in rejection region) **or** if **$p\\text{-value} < \\alpha$** (*\"If $p$ is low, $H_0$ must go\"*). Never say \"accept $H_0$\" — say **\"fail to reject $H_0$.\"**",
+          "**Errors & Power:**",
+          "**Type I Error ($\\alpha$):** Rejecting a **TRUE** $H_0$ (false positive / convicting an innocent person).",
+          "**Type II Error ($\\beta$):** Failing to reject a **FALSE** $H_0$ (false negative / acquitting a guilty person).",
+          "**Power of a Test ($1 - \\beta$):** Probability of correctly rejecting a **FALSE** $H_0$.",
+          "Only **increasing sample size ($n$)** reduces *both* Type I and Type II errors simultaneously.",
+          "**7 Master Test Statistics:**",
+          "**Single Mean:** $t = \\frac{\\bar{X} - \\mu_0}{s / \\sqrt{n}}$ ($df = n - 1$)",
+          "**Two Independent Means:** Pooled $t$ ($df = n_1 + n_2 - 2$, equal variances) or Welch's unpooled $t$ (unequal variances)",
+          "**Dependent / Matched Pairs:** $t = \\frac{\\bar{d} - \\mu_{d0}}{s_d / \\sqrt{n}}$ ($df = n - 1$ pairs)",
+          "**Single Variance:** $\\chi^2 = \\frac{(n - 1)s^2}{\\sigma_0^2}$ ($df = n - 1$; **square SDs first!**)",
+          "**Two Variances:** $F = \\frac{s_1^2}{s_2^2}$ ($s_1^2 \\ge s_2^2$ on top; $df_1 = n_1 - 1, df_2 = n_2 - 1$; **square SDs first!**)",
+          "**Sample Correlation ($H_0: \\rho = 0$):** $t = \\frac{r\\sqrt{n - 2}}{\\sqrt{1 - r^2}}$ ($df = n - 2$)",
+          "**Contingency Table (Independence):** $\\chi^2 = \\sum \\frac{(O_{ij} - E_{ij})^2}{E_{ij}}$ ($df = (r - 1)(c - 1)$, always right-tailed)",
+          "**Non-Parametric Tests (e.g., Spearman Rank Correlation $r_s$):** Use when data are ranked/ordinal, distributional assumptions fail (small non-normal samples / extreme outliers), or the hypothesis is not about a numerical parameter."
+        ],
+        "latexExpressions": [
+          "t = \\frac{\\bar{X} - \\mu_0}{s / \\sqrt{n}}",
+          "df = n - 1",
+          "df = n_1 + n_2 - 2",
+          "t = \\frac{\\bar{d} - \\mu_{d0}}{s_d / \\sqrt{n}}",
+          "\\chi^2 = \\frac{(n - 1)s^2}{\\sigma_0^2}",
+          "F = \\frac{s_1^2}{s_2^2}",
+          "df_1 = n_1 - 1, df_2 = n_2 - 1",
+          "H_0: \\rho = 0",
+          "t = \\frac{r\\sqrt{n - 2}}{\\sqrt{1 - r^2}}",
+          "df = n - 2",
+          "\\chi^2 = \\sum \\frac{(O_{ij} - E_{ij})^2}{E_{ij}}",
+          "df = (r - 1)(c - 1)"
+        ]
+      },
+      {
+        "moduleKey": "quant-m8",
+        "subjectId": "quant",
+        "moduleCode": "m8",
+        "heading": "M8: The Return and Risk of a Financial Portfolio (2027 Module 8)",
+        "bullets": [
+          "**Portfolio Expected Return:**",
+          "**2-Asset Portfolio Variance & Standard Deviation:**",
+          "$\\rho_{AB} = +1$: $\\sigma_P = w_A \\sigma_A + w_B \\sigma_B$ (**zero** diversification benefit).",
+          "$\\rho_{AB} < +1$: $\\sigma_P < w_A \\sigma_A + w_B \\sigma_B$ (diversification **reduces** risk!).",
+          "$\\rho_{AB} = -1$: $\\sigma_P = |w_A \\sigma_A - w_B \\sigma_B|$ (zero-risk portfolio possible when $w_A \\sigma_A = w_B \\sigma_B$).",
+          "**$N$-Asset Covariance Matrix:** Contains $N$ diagonal **variances** + $N(N - 1)$ off-diagonal covariance cells = $\\frac{N(N - 1)}{2}$ **unique covariance pairs**. As $N \\to \\infty$, individual variances wash out and $\\sigma_P^2 \\to$ **average covariance**.",
+          "**Joint-Probability Expected Covariance:**",
+          "**Global Minimum-Variance Portfolio (GMVP), Efficient Frontier & Optimal Portfolio:**",
+          "2-Asset GMVP weight: $w_A^* = \\frac{\\sigma_B^2 - \\text{Cov}_{AB}}{\\sigma_A^2 + \\sigma_B^2 - 2\\text{Cov}_{AB}}$, $w_B^* = 1 - w_A^*$.",
+          "**Markowitz Efficient Frontier:** Upper portion of the Minimum-Variance Frontier **above** the GMVP (maximizes return for each risk level).",
+          "**Optimal Risky Portfolio:** Tangency point where the **Capital Allocation Line (CAL)** from the Risk-Free Rate ($R_f$) achieves the **highest Sharpe Ratio**."
+        ],
+        "latexExpressions": [
+          "E(R_P) = \\sum_{i=1}^N w_i \\cdot E(R_i), \\qquad \\sum_{i=1}^N w_i = 1",
+          "\\sigma_P^2 = w_A^2 \\sigma_A^2 + w_B^2 \\sigma_B^2 + 2 w_A w_B \\text{Cov}(R_A, R_B) = w_A^2 \\sigma_A^2 + w_B^2 \\sigma_B^2 + 2 w_A w_B \\rho_{AB} \\sigma_A \\sigma_B",
+          "\\text{Cov}(R_A, R_B) = \\sum_{i=1}^S P(S_i)\\bigl[R_{A,i} - E(R_A)\\bigr]\\bigl[R_{B,i} - E(R_B)\\bigr]"
+        ]
+      }
+    ]
+  }
+}

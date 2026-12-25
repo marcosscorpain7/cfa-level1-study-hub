@@ -1,0 +1,25 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+.vite/
+
+# Environment & Local Secrets
+.env*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Study Material & Copyrighted Document Guardrail
+*.pdf
+*.PDF
+*.epub
+*.zip
+*.docx
+CFA STUDY MATERIAL/
+*KAPLAN*
+*Practice Pack*
+*FinTree*
+*Mock*.pdf
