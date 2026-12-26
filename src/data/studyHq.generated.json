@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-26T09:59:22Z",
+    "syncedAt": "2026-12-26T16:22:24Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 14 (In Progress) — Quantitative Methods M9: Simulation of Financial Asset Prices and Returns — Q1 of 6",
+    "currentPosition": "Step 14 (In Progress) — Quantitative Methods M9: Simulation of Financial Asset Prices and Returns — Q2 of 6 (1/1 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m9",
     "lastCompletedStep": "Step 13 — Quant M8: Return & Risk of a Financial Portfolio (6/6 = 100%)",
@@ -39,11 +39,11 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 12,
-        "qBankAnswered": 85,
-        "accuracyText": "88% (75/85; 1 pending recap)",
+        "qBankAnswered": 86,
+        "accuracyText": "88% (76/86; 1 pending recap)",
         "accuracyPct": 88,
-        "correctCount": 75,
-        "totalCount": 85,
+        "correctCount": 76,
+        "totalCount": 86,
         "pendingRecapCount": 1,
         "cumulativeTestStatus": "Pending"
       },
