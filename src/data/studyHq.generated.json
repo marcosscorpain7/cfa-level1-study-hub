@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-26T09:29:28Z",
+    "syncedAt": "2026-12-26T09:53:28Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,11 +11,11 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 13 (In Progress) — Quantitative Methods M8: Return & Risk of a Financial Portfolio — Q6 of 6 (5/5 so far)",
+    "currentPosition": "Step 13 Complete — Quantitative Methods Module 8 Finished! (6/6 = 100%) — Awaiting 'next' for Step 14 (Quant M9)",
     "currentSubjectId": "quant",
-    "currentModuleCode": "m8",
-    "lastCompletedStep": "Step 12 — Quant M7B: Hypothesis Testing (5/6 = 83%)",
-    "spacedRepCurrent": 2,
+    "currentModuleCode": "m9",
+    "lastCompletedStep": "Step 13 — Quant M8: Return & Risk of a Financial Portfolio (6/6 = 100%)",
+    "spacedRepCurrent": 3,
     "spacedRepTarget": 5,
     "postTripWarmup": "Scheduled (after Jan 1 – Jan 12, 2027 trip)",
     "lesPortalSync": "Complete (CFA-27-05-LI synced 2026-11-28)",
@@ -38,12 +38,12 @@
         "name": "Quantitative Methods",
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
-        "microLoopsDone": 11,
-        "qBankAnswered": 84,
-        "accuracyText": "88% (74/84; 1 pending recap)",
+        "microLoopsDone": 12,
+        "qBankAnswered": 85,
+        "accuracyText": "88% (75/85; 1 pending recap)",
         "accuracyPct": 88,
-        "correctCount": 74,
-        "totalCount": 84,
+        "correctCount": 75,
+        "totalCount": 85,
         "pendingRecapCount": 1,
         "cumulativeTestStatus": "Pending"
       },
@@ -482,7 +482,7 @@
           "displayCode": "M8",
           "title": "The Return and Risk of a Financial Portfolio",
           "kind": "core",
-          "status": "in_progress",
+          "status": "completed",
           "finTreeTimestamp": "5:28:08 – 5:41:14 (LM5: Portfolio Mathematics)",
           "alignmentNotes": "Portfolio stats, minimum-variance portfolio, efficient frontier, optimal portfolio"
         },
@@ -493,7 +493,7 @@
           "displayCode": "M9",
           "title": "Simulation of Financial Asset Prices and Returns",
           "kind": "core",
-          "status": "upcoming",
+          "status": "in_progress",
           "finTreeTimestamp": "5:41:14 – 5:57:03 (LM6: Simulation Methods)",
           "alignmentNotes": "⚠️ Expanded in 2027 LES: Historical simulation, Bootstrapping, Monte Carlo (check 2027 LES directly)"
         },
