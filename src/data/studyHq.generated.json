@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-25T06:29:57Z",
+    "syncedAt": "2026-12-26T08:31:11Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 13 (In Progress) — Quantitative Methods M8: Return & Risk of a Financial Portfolio — Q1 of 6",
+    "currentPosition": "Step 13 (In Progress) — Quantitative Methods M8: Return & Risk of a Financial Portfolio — Q2 of 6 (1/1 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m8",
     "lastCompletedStep": "Step 12 — Quant M7B: Hypothesis Testing (5/6 = 83%)",
@@ -39,11 +39,11 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 11,
-        "qBankAnswered": 79,
-        "accuracyText": "87% (69/79; 1 pending recap)",
-        "accuracyPct": 87,
-        "correctCount": 69,
-        "totalCount": 79,
+        "qBankAnswered": 80,
+        "accuracyText": "88% (70/80; 1 pending recap)",
+        "accuracyPct": 88,
+        "correctCount": 70,
+        "totalCount": 80,
         "pendingRecapCount": 1,
         "cumulativeTestStatus": "Pending"
       },
