@@ -7,8 +7,9 @@ import { m5 } from './quant/m5';
 import { m6 } from './quant/m6';
 import { m7 } from './quant/m7';
 import { m8 } from './quant/m8';
+import { m9 } from './quant/m9';
 
-export const RICH_MODULES: RichStudyModule[] = [m1, m2, m3, m4, m5, m6, m7, m8];
+export const RICH_MODULES: RichStudyModule[] = [m1, m2, m3, m4, m5, m6, m7, m8, m9];
 
 export const RICH_MODULE_MAP: Record<string, RichStudyModule> = Object.fromEntries(
   RICH_MODULES.map((mod) => [mod.id, mod]),

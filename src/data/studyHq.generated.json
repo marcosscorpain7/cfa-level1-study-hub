@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-26T09:53:28Z",
+    "syncedAt": "2026-12-26T09:59:22Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 13 Complete — Quantitative Methods Module 8 Finished! (6/6 = 100%) — Awaiting 'next' for Step 14 (Quant M9)",
+    "currentPosition": "Step 14 (In Progress) — Quantitative Methods M9: Simulation of Financial Asset Prices and Returns — Q1 of 6",
     "currentSubjectId": "quant",
     "currentModuleCode": "m9",
     "lastCompletedStep": "Step 13 — Quant M8: Return & Risk of a Financial Portfolio (6/6 = 100%)",
@@ -1786,6 +1786,26 @@
           "E(R_P) = \\sum_{i=1}^N w_i \\cdot E(R_i), \\qquad \\sum_{i=1}^N w_i = 1",
           "\\sigma_P^2 = w_A^2 \\sigma_A^2 + w_B^2 \\sigma_B^2 + 2 w_A w_B \\text{Cov}(R_A, R_B) = w_A^2 \\sigma_A^2 + w_B^2 \\sigma_B^2 + 2 w_A w_B \\rho_{AB} \\sigma_A \\sigma_B",
           "\\text{Cov}(R_A, R_B) = \\sum_{i=1}^S P(S_i)\\bigl[R_{A,i} - E(R_A)\\bigr]\\bigl[R_{B,i} - E(R_B)\\bigr]"
+        ]
+      },
+      {
+        "moduleKey": "quant-m9",
+        "subjectId": "quant",
+        "moduleCode": "m9",
+        "heading": "M9: Simulation of Financial Asset Prices and Returns (2027 Module 9)",
+        "bullets": [
+          "**Historical Simulation (Non-Parametric):** Replays actual historical returns directly — **preserves fat tails, skewness & cross-asset correlations** with no distribution assumption, but **cannot produce losses/gains worse than past data** and assumes history repeats.",
+          "**Bootstrapping (Resampling *With* Replacement):** Draws random observations from historical returns **with replacement** (Excel/Sheets: `=INDEX($B$2:$B$61, RANDBETWEEN(1, 60))`). **Block Bootstrapping** draws contiguous blocks (e.g., 3-month chunks) to preserve **serial correlation & volatility clustering**.",
+          "**Monte Carlo Simulation (Parametric):** Generates thousands of synthetic paths from an assumed distribution via the **Inverse Transform Method** (Excel/Sheets: `=NORM.S.INV(RAND())` for $Z \\sim N(0,1)$, or `=NORM.INV(RAND(), mu, sigma)`).",
+          "**Geometric Brownian Motion (GBM) Price Path:**",
+          "Guarantees $S_t > 0$ (lognormal prices); $-\\frac{1}{2}\\sigma^2$ is the **Itô convexity adjustment** (drift adjustment between arithmetic & log returns).",
+          "**Monte Carlo Standard Error Scaling ($1/\\sqrt{K}$):** Doubling accuracy (cutting SE in half) requires **$4\\times$ the number of trials ($K$)**; cutting SE to one-third requires **$9\\times$** trials.",
+          "**Correlated Shocks (2-Asset Cholesky Decomposition):** Given independent $Z_1, Z_2 \\sim N(0,1)$ and target correlation $\\rho$:",
+          "**Model Risk:** **Garbage In, Garbage Out (GIGO)** — mis-specified distributions (e.g., assuming Normal returns during fat-tailed crashes) produce deceptively precise yet wrong risk estimates."
+        ],
+        "latexExpressions": [
+          "S_t = S_{t-1} \\cdot e^{(\\mu - \\frac{1}{2}\\sigma^2)\\Delta t + \\sigma\\sqrt{\\Delta t}\\,Z_t}",
+          "Z_A = Z_1, \\qquad Z_B = \\rho Z_1 + \\sqrt{1 - \\rho^2}\\,Z_2"
         ]
       }
     ]

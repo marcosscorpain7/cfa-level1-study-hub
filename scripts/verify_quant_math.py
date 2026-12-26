@@ -60,7 +60,7 @@ function loadTsModule(relPath) {
 }
 
 const modules = [];
-for (let i = 1; i <= 8; i++) {
+for (let i = 1; i <= 9; i++) {
   const exp = loadTsModule(`src/data/modules/quant/m${i}.ts`);
   modules.push(exp[`m${i}`]);
 }
@@ -378,6 +378,14 @@ VERIFIERS: dict[str, Callable[[], float]] = {
         / (18.0 ** 2 + 12.0 ** 2 - 2.0 * 0.25 * 18.0 * 12.0)
     ) * 100.0,
     "m8_rq_sharpe_cal": lambda: 4.0 + 0.75 * 12.0,
+    # M9: Simulation of Financial Asset Prices and Returns
+    "m9_ex_hist_var": lambda: 1000000.0 * 0.084,
+    "m9_ex_boot_path": lambda: (1.06 * 0.95 * 1.06 - 1.0) * 100.0,
+    "m9_ex_gbm_1m": lambda: 100.0 * math.exp((0.08 - 0.5 * (0.20 ** 2)) * (1.0 / 12.0) + 0.20 * math.sqrt(1.0 / 12.0) * 1.20),
+    "m9_ex_mc_trials": lambda: 1000.0 * ((0.60 / 0.30) ** 2),
+    "m9_ex_cholesky_zb": lambda: 0.60 * 1.00 + math.sqrt(1.0 - 0.60 ** 2) * (-0.50),
+    "m9_rq_gbm_price": lambda: 50.0 * math.exp((0.10 - 0.5 * (0.20 ** 2)) * 1.0 + 0.20 * 1.0 * 1.00),
+    "m9_rq_cholesky_shock": lambda: 0.80 * 1.50 + math.sqrt(1.0 - 0.80 ** 2) * (-1.00),
 }
 
 
@@ -399,7 +407,7 @@ def looks_numeric_recall(q: dict[str, Any]) -> bool:
 
 
 def verify_modules(modules: list[dict[str, Any]]) -> tuple[int, int]:
-    assert len(modules) == 8, f"Expected 8 quant modules, found {len(modules)}"
+    assert len(modules) == 9, f"Expected 9 quant modules, found {len(modules)}"
     verified_keys_seen: list[str] = []
     worked_count = 0
     recall_numeric_count = 0
@@ -452,7 +460,7 @@ def verify_modules(modules: list[dict[str, Any]]) -> tuple[int, int]:
     assert len(verified_keys_seen) == len(set(verified_keys_seen)), "Duplicate verifyKeys detected!"
     unused = set(VERIFIERS.keys()) - set(verified_keys_seen)
     assert not unused, f"Unexercised verifier keys: {sorted(unused)}"
-    assert len(verified_keys_seen) == 78, f"Expected 78 verified keys, got {len(verified_keys_seen)}"
+    assert len(verified_keys_seen) == 85, f"Expected 85 verified keys, got {len(verified_keys_seen)}"
     return worked_count, recall_numeric_count
 
 
