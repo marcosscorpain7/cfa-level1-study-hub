@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T16:01:18Z",
+    "syncedAt": "2026-12-27T16:07:58Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 14 Complete — Quantitative Methods Module 9 Finished! (6/6 = 100%) — Awaiting 'next' for Step 15 (Quant M10)",
+    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Q1 of 6",
     "currentSubjectId": "quant",
     "currentModuleCode": "m10",
     "lastCompletedStep": "Step 14 — Quant M9: Simulation of Financial Asset Prices and Returns (6/6 = 100%)",
@@ -1806,6 +1806,29 @@
         "latexExpressions": [
           "S_t = S_{t-1} \\cdot e^{(\\mu - \\frac{1}{2}\\sigma^2)\\Delta t + \\sigma\\sqrt{\\Delta t}\\,Z_t}",
           "Z_A = Z_1, \\qquad Z_B = \\rho Z_1 + \\sqrt{1 - \\rho^2}\\,Z_2"
+        ]
+      },
+      {
+        "moduleKey": "quant-m10",
+        "subjectId": "quant",
+        "moduleCode": "m10",
+        "heading": "M10: Applications of Simple Linear Regression in Finance (2027 Module 10)",
+        "bullets": [
+          "**Ordinary Least Squares (OLS) Line & Coefficients:**",
+          "Residual: $e_i = Y_i - \\hat{Y}_i$; OLS minimizes **Sum of Squared Errors ($\\text{SSE} = \\sum e_i^2$)**.",
+          "**TI BA II Plus (`LIN` mode):** `2nd` → `7` (`DATA`) → enter `(X, Y)` pairs → `2nd` → `8` (`STAT`) → ensure `LIN` → `a` = **intercept ($\\hat{b}_0$)**, `b` = **slope ($\\hat{b}_1$)**, `r` = correlation (`r² = R²`).",
+          "**ANOVA Table & Goodness of Fit:**",
+          "$df_{\\text{reg}} = 1$, $df_{\\text{err}} = n - 2$, $df_{\\text{total}} = n - 1$; $F = \\frac{\\text{MSR}}{\\text{MSE}} = t_{\\hat{b}_1}^2$ *(in simple linear regression!)*.",
+          "**Slope Hypothesis Test ($df = n - 2$) & Forecast Standard Error ($s_f$):**",
+          "Prediction intervals widen the **further** $X_f$ sits from the sample mean $\\bar{X}$.",
+          "**`L-I-N-E` Assumptions:** **L**inearity, **I**ndependence & Homoskedasticity (constant residual variance), **N**ormality of residuals, **E**xpected residual = `0`.",
+          "**Functional Forms:** **Log-Lin** ($\\ln Y = b_0 + b_1 X$, compound growth rate), **Lin-Log** ($Y = b_0 + b_1 \\ln X$, diminishing marginal effect), **Log-Log** ($\\ln Y = b_0 + b_1 \\ln X$, constant elasticity).",
+          "**CAPM / Market Model:** $(R_i - R_f) = \\alpha_i + \\beta_i(R_m - R_f) + \\varepsilon_i$ (intercept = Jensen's alpha; slope = beta)."
+        ],
+        "latexExpressions": [
+          "\\hat{Y}_i = \\hat{b}_0 + \\hat{b}_1 X_i, \\qquad \\hat{b}_1 = \\frac{\\text{Cov}(X, Y)}{s_X^2} = r_{XY}\\frac{s_Y}{s_X}, \\qquad \\hat{b}_0 = \\bar{Y} - \\hat{b}_1 \\bar{X}",
+          "\\text{SST} = \\text{SSR} + \\text{SSE}, \\qquad R^2 = \\frac{\\text{SSR}}{\\text{SST}} = r_{XY}^2, \\qquad \\text{SEE} = \\sqrt{\\text{MSE}} = \\sqrt{\\frac{\\text{SSE}}{n - 2}}",
+          "t = \\frac{\\hat{b}_1 - B_1}{s_{\\hat{b}_1}}, \\qquad s_f = s_e \\sqrt{1 + \\frac{1}{n} + \\frac{(X_f - \\bar{X})^2}{(n - 1)s_X^2}}"
         ]
       }
     ]

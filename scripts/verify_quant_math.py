@@ -60,7 +60,7 @@ function loadTsModule(relPath) {
 }
 
 const modules = [];
-for (let i = 1; i <= 9; i++) {
+for (let i = 1; i <= 10; i++) {
   const exp = loadTsModule(`src/data/modules/quant/m${i}.ts`);
   modules.push(exp[`m${i}`]);
 }
@@ -386,6 +386,15 @@ VERIFIERS: dict[str, Callable[[], float]] = {
     "m9_ex_cholesky_zb": lambda: 0.60 * 1.00 + math.sqrt(1.0 - 0.60 ** 2) * (-0.50),
     "m9_rq_gbm_price": lambda: 50.0 * math.exp((0.10 - 0.5 * (0.20 ** 2)) * 1.0 + 0.20 * 1.0 * 1.00),
     "m9_rq_cholesky_shock": lambda: 0.80 * 1.50 + math.sqrt(1.0 - 0.80 ** 2) * (-1.00),
+    # M10: Applications of Simple Linear Regression in Finance
+    "m10_ex_slope_b1": lambda: 24.0 / 16.0,
+    "m10_ex_forecast_y": lambda: (1.6 - (24.0 / 16.0) * 1.0) + (24.0 / 16.0) * 4.0,
+    "m10_ex_anova_r2": lambda: (180.0 / (180.0 + 120.0)) * 100.0,
+    "m10_ex_anova_f": lambda: 180.0 / (120.0 / 20.0),
+    "m10_ex_beta_tstat": lambda: (1.30 - 1.00) / 0.12,
+    "m10_ex_pred_se": lambda: math.sqrt(120.0 / 20.0) * math.sqrt(1.0 + 1.0 / 22.0 + ((5.0 - 1.0) ** 2) / (21.0 * 16.0)),
+    "m10_rq_forecast": lambda: (5.0 - (18.0 / 9.0) * 2.0) + (18.0 / 9.0) * 6.0,
+    "m10_rq_anova_f": lambda: 240.0 / (160.0 / 30.0),
 }
 
 
@@ -407,7 +416,7 @@ def looks_numeric_recall(q: dict[str, Any]) -> bool:
 
 
 def verify_modules(modules: list[dict[str, Any]]) -> tuple[int, int]:
-    assert len(modules) == 9, f"Expected 9 quant modules, found {len(modules)}"
+    assert len(modules) == 10, f"Expected 10 quant modules, found {len(modules)}"
     verified_keys_seen: list[str] = []
     worked_count = 0
     recall_numeric_count = 0
@@ -460,7 +469,7 @@ def verify_modules(modules: list[dict[str, Any]]) -> tuple[int, int]:
     assert len(verified_keys_seen) == len(set(verified_keys_seen)), "Duplicate verifyKeys detected!"
     unused = set(VERIFIERS.keys()) - set(verified_keys_seen)
     assert not unused, f"Unexercised verifier keys: {sorted(unused)}"
-    assert len(verified_keys_seen) == 85, f"Expected 85 verified keys, got {len(verified_keys_seen)}"
+    assert len(verified_keys_seen) == 93, f"Expected 93 verified keys, got {len(verified_keys_seen)}"
     return worked_count, recall_numeric_count
 
 
