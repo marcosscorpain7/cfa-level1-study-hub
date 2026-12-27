@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T19:43:41Z",
+    "syncedAt": "2026-12-27T19:49:40Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q2 of 6 (1/1 so far)",
+    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q3 of 6 (2/2 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m11",
     "lastCompletedStep": "Step 15 — Quant M10: Applications of Simple Linear Regression in Finance (6/8 = 75% incl. 2 redos)",
@@ -39,11 +39,11 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 14,
-        "qBankAnswered": 100,
-        "accuracyText": "88% (88/100; 1 pending recap)",
+        "qBankAnswered": 101,
+        "accuracyText": "88% (89/101; 1 pending recap)",
         "accuracyPct": 88,
-        "correctCount": 88,
-        "totalCount": 100,
+        "correctCount": 89,
+        "totalCount": 101,
         "pendingRecapCount": 1,
         "cumulativeTestStatus": "Pending"
       },
