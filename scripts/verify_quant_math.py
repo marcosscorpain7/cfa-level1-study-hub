@@ -60,7 +60,7 @@ function loadTsModule(relPath) {
 }
 
 const modules = [];
-for (let i = 1; i <= 10; i++) {
+for (let i = 1; i <= 11; i++) {
   const exp = loadTsModule(`src/data/modules/quant/m${i}.ts`);
   modules.push(exp[`m${i}`]);
 }
@@ -395,6 +395,14 @@ VERIFIERS: dict[str, Callable[[], float]] = {
     "m10_ex_pred_se": lambda: math.sqrt(120.0 / 20.0) * math.sqrt(1.0 + 1.0 / 22.0 + ((5.0 - 1.0) ** 2) / (21.0 * 16.0)),
     "m10_rq_forecast": lambda: (5.0 - (18.0 / 9.0) * 2.0) + (18.0 / 9.0) * 6.0,
     "m10_rq_anova_f": lambda: 240.0 / (160.0 / 30.0),
+    # M11: Introduction to Financial Data Science
+    "m11_ex_split_counts": lambda: 5000.0 * 0.20,
+    "m11_ex_precision": lambda: (36.0 / (36.0 + 9.0)) * 100.0,
+    "m11_ex_recall": lambda: (36.0 / (36.0 + 4.0)) * 100.0,
+    "m11_ex_f1": lambda: (2.0 * 0.80 * 0.90 / (0.80 + 0.90)) * 100.0,
+    "m11_ex_imbalanced_acc": lambda: ((0.0 + 990.0) / 1000.0) * 100.0,
+    "m11_rq_precision": lambda: (40.0 / (40.0 + 10.0)) * 100.0,
+    "m11_rq_f1": lambda: (2.0 * 0.60 * 0.90 / (0.60 + 0.90)) * 100.0,
 }
 
 
@@ -416,7 +424,7 @@ def looks_numeric_recall(q: dict[str, Any]) -> bool:
 
 
 def verify_modules(modules: list[dict[str, Any]]) -> tuple[int, int]:
-    assert len(modules) == 10, f"Expected 10 quant modules, found {len(modules)}"
+    assert len(modules) == 11, f"Expected 11 quant modules, found {len(modules)}"
     verified_keys_seen: list[str] = []
     worked_count = 0
     recall_numeric_count = 0
@@ -469,7 +477,7 @@ def verify_modules(modules: list[dict[str, Any]]) -> tuple[int, int]:
     assert len(verified_keys_seen) == len(set(verified_keys_seen)), "Duplicate verifyKeys detected!"
     unused = set(VERIFIERS.keys()) - set(verified_keys_seen)
     assert not unused, f"Unexercised verifier keys: {sorted(unused)}"
-    assert len(verified_keys_seen) == 93, f"Expected 93 verified keys, got {len(verified_keys_seen)}"
+    assert len(verified_keys_seen) == 100, f"Expected 100 verified keys, got {len(verified_keys_seen)}"
     return worked_count, recall_numeric_count
 
 

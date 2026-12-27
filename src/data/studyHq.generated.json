@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T19:14:01Z",
+    "syncedAt": "2026-12-27T19:18:58Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Spaced-Repetition Recap #3 Due on 'next' -> Next Module: Quantitative Methods M11 (Financial Data Science, AI & LLMs)",
+    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q1 of 6 (0/0 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m11",
     "lastCompletedStep": "Step 15 — Quant M10: Applications of Simple Linear Regression in Finance (6/8 = 75% incl. 2 redos)",
@@ -1855,6 +1855,34 @@
           "\\hat{Y}_i = \\hat{b}_0 + \\hat{b}_1 X_i, \\qquad \\hat{b}_1 = \\frac{\\text{Cov}(X, Y)}{s_X^2} = r_{XY}\\frac{s_Y}{s_X}, \\qquad \\hat{b}_0 = \\bar{Y} - \\hat{b}_1 \\bar{X}",
           "\\text{SST} = \\text{SSR} + \\text{SSE}, \\qquad R^2 = \\frac{\\text{SSR}}{\\text{SST}} = r_{XY}^2, \\qquad \\text{SEE} = \\sqrt{\\text{MSE}} = \\sqrt{\\frac{\\text{SSE}}{n - 2}}",
           "t = \\frac{\\hat{b}_1 - B_1}{s_{\\hat{b}_1}}, \\qquad s_f = s_e \\sqrt{1 + \\frac{1}{n} + \\frac{(X_f - \\bar{X})^2}{(n - 1)s_X^2}}"
+        ]
+      },
+      {
+        "moduleKey": "quant-m11",
+        "subjectId": "quant",
+        "moduleCode": "m11",
+        "heading": "M11: Introduction to Financial Data Science (2027 Module 11)",
+        "bullets": [
+          "**Big Data 4 Vs:** **V**olume (massive scale), **V**elocity (real-time streaming speed), **V**ariety (structured tables, semi-structured JSON/HTML, unstructured text/audio/satellite), **V**eracity (data reliability, bias & noise).",
+          "**3 Alternative Data Sources:** **Individuals** (social media, web searches, product reviews), **Business Processes** (credit-card transactions, corporate exhaust, supply-chain invoices), **Sensors / IoT** (satellite imagery of parking lots, shipping-vessel AIS signals, weather/energy sensors).",
+          "**AI / ML / DL / LLM Hierarchy & 3 ML Paradigms:**",
+          "*Supervised Learning* (labeled target $Y$): **Regression** (continuous $Y$, e.g., next-quarter return) & **Classification** (categorical $Y$, e.g., default vs. non-default).",
+          "*Unsupervised Learning* (no labels, $X$ only): **Clustering** (peer grouping, e.g., $K$-means) & **Dimension Reduction** (e.g., PCA — Principal Component Analysis).",
+          "*Reinforcement Learning (RL)*: An **agent** learns optimal actions inside an **environment** via trial-and-error **rewards/penalties** (e.g., optimal trade execution / dynamic hedging).",
+          "**3-Way Data Split & Generalization:**",
+          "**Training Set** (~60%): fit model parameters. **Validation Set** (~20%): tune hyperparameters & pick model complexity. **Vaulted Test Set** (~20%): touched *once* at the end for an honest out-of-sample score.",
+          "*Time-Series Rule:* Split **chronologically** (train on past, test on future) — never randomly shuffle financial time series or you introduce **look-ahead bias**.",
+          "*Underfitting (High Bias):* too simple; high error on *both* train and validation. *Overfitting (High Variance):* memorizes noise; tiny train error, huge validation error (**large generalization gap**).",
+          "**Confusion Matrix & Classifier Metrics:**",
+          "*Imbalanced-Class Trap:* If only 1% of bonds default, predicting \"No Default\" for every bond yields **99% accuracy** with **0% recall** — always inspect Precision, Recall & $F_1$ on rare-event finance problems!",
+          "**NLP, LLMs & Generative AI:**",
+          "*Text Pipeline:* Tokenization → Stop-word removal → Stemming/Lemmatization → Bag of Words (BoW) / TF-IDF / Dense Embeddings.",
+          "*LLMs (Large Language Models):* Transformer-based deep neural networks trained on vast text; **RAG (Retrieval-Augmented Generation)** grounds outputs in verified filings/documents to cut **hallucinations**.",
+          "*4 Key AI/LLM Risks:* **Hallucinations** (plausible falsehoods), **Black-box opacity** (low explainability), **Data privacy / MNPI / bias**, and **Regime drift** (analysts retain fiduciary & Standard V(A) diligence responsibility).",
+          "**FinTech Applications:** Robo-advisors, Algorithmic trading & High-Frequency Trading (HFT), NLP/sentiment analytics, Risk & RegTech anomaly detection, and Distributed Ledger Technology (DLT / Blockchain) & asset tokenization."
+        ],
+        "latexExpressions": [
+          "\\text{Precision} = \\frac{\\text{TP}}{\\text{TP} + \\text{FP}}, \\qquad \\text{Recall} = \\frac{\\text{TP}}{\\text{TP} + \\text{FN}}, \\qquad F_1 = \\frac{2 \\cdot \\text{Precision} \\cdot \\text{Recall}}{\\text{Precision} + \\text{Recall}}, \\qquad \\text{Accuracy} = \\frac{\\text{TP} + \\text{TN}}{\\text{Total}}"
         ]
       }
     ]
