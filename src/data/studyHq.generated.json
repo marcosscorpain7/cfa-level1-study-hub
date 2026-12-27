@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T19:07:53Z",
+    "syncedAt": "2026-12-27T19:11:08Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Redo 1 of 2 (4/6 = 67% so far)",
+    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Redo 2 of 2 (5/7 = 71% so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m10",
     "lastCompletedStep": "Step 14 — Quant M9: Simulation of Financial Asset Prices and Returns (6/6 = 100%)",
@@ -39,12 +39,12 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 13,
-        "qBankAnswered": 97,
-        "accuracyText": "88% (85/97; 3 pending recap)",
+        "qBankAnswered": 98,
+        "accuracyText": "88% (86/98; 2 pending recap)",
         "accuracyPct": 88,
-        "correctCount": 85,
-        "totalCount": 97,
-        "pendingRecapCount": 3,
+        "correctCount": 86,
+        "totalCount": 98,
+        "pendingRecapCount": 2,
         "cumulativeTestStatus": "Pending"
       },
       {
@@ -394,8 +394,8 @@
       "source": "Step 15 Q5",
       "mistakeType": "Concept",
       "rootCause": "Unsure on megaphone residual plot (correct: C). Decode the Greek: Homo=same, Hetero=different, Skedasticity=scatter/spread. A widening megaphone/cone of residuals = Heteroskedasticity -> breaks standard errors, t-stats & F-stats!",
-      "redoStatusRaw": "Pending Recap",
-      "status": "ACTIVE"
+      "redoStatusRaw": "Cleared (Redo 1)",
+      "status": "CLEARED"
     },
     {
       "id": "2026-12-28-quant-m10-step-15-q6",
