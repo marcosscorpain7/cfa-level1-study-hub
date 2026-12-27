@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T17:20:43Z",
+    "syncedAt": "2026-12-27T17:25:31Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Q2 of 6 (1/1 so far)",
+    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Q3 of 6 (2/2 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m10",
     "lastCompletedStep": "Step 14 — Quant M9: Simulation of Financial Asset Prices and Returns (6/6 = 100%)",
@@ -39,11 +39,11 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 13,
-        "qBankAnswered": 92,
-        "accuracyText": "89% (82/92; 1 pending recap)",
+        "qBankAnswered": 93,
+        "accuracyText": "89% (83/93; 1 pending recap)",
         "accuracyPct": 89,
-        "correctCount": 82,
-        "totalCount": 92,
+        "correctCount": 83,
+        "totalCount": 93,
         "pendingRecapCount": 1,
         "cumulativeTestStatus": "Pending"
       },
