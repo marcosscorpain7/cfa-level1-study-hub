@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T18:53:21Z",
+    "syncedAt": "2026-12-27T18:56:56Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Q5 of 6 (4/4 so far)",
+    "currentPosition": "Step 15 (In Progress) — Quantitative Methods M10: Applications of Simple Linear Regression in Finance — Q6 of 6 (4/5 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m10",
     "lastCompletedStep": "Step 14 — Quant M9: Simulation of Financial Asset Prices and Returns (6/6 = 100%)",
@@ -39,12 +39,12 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 13,
-        "qBankAnswered": 95,
-        "accuracyText": "89% (85/95; 1 pending recap)",
+        "qBankAnswered": 96,
+        "accuracyText": "89% (85/96; 2 pending recap)",
         "accuracyPct": 89,
         "correctCount": 85,
-        "totalCount": 95,
-        "pendingRecapCount": 1,
+        "totalCount": 96,
+        "pendingRecapCount": 2,
         "cumulativeTestStatus": "Pending"
       },
       {
@@ -381,6 +381,19 @@
       "source": "Step 12 Q1",
       "mistakeType": "Formula / Calc",
       "rootCause": "Picked C (t=0.33, divided 0.60% by raw s=1.80%) instead of A (t=2.00 > 1.690, Reject H0). Always divide s by sqrt(n) to get Standard Error first: SE = 1.80%/sqrt(36) = 0.30%, then t = 0.60%/0.30% = 2.00!",
+      "redoStatusRaw": "Pending Recap",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "2026-12-28-quant-m10-step-15-q5",
+      "date": "2026-12-28",
+      "topicModuleRaw": "Quant M10 (L-I-N-E / Heteroskedasticity)",
+      "subjectId": "quant",
+      "moduleCode": "m10",
+      "subSection": "L-I-N-E / Heteroskedasticity",
+      "source": "Step 15 Q5",
+      "mistakeType": "Concept",
+      "rootCause": "Unsure on megaphone residual plot (correct: C). Decode the Greek: Homo=same, Hetero=different, Skedasticity=scatter/spread. A widening megaphone/cone of residuals = Heteroskedasticity -> breaks standard errors, t-stats & F-stats!",
       "redoStatusRaw": "Pending Recap",
       "status": "ACTIVE"
     }
