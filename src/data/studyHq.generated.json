@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-27T19:49:40Z",
+    "syncedAt": "2026-12-27T19:52:41Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q3 of 6 (2/2 so far)",
+    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q4 of 6 (2/3 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m11",
     "lastCompletedStep": "Step 15 — Quant M10: Applications of Simple Linear Regression in Finance (6/8 = 75% incl. 2 redos)",
@@ -39,12 +39,12 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 14,
-        "qBankAnswered": 101,
-        "accuracyText": "88% (89/101; 1 pending recap)",
-        "accuracyPct": 88,
+        "qBankAnswered": 102,
+        "accuracyText": "87% (89/102; 2 pending recap)",
+        "accuracyPct": 87,
         "correctCount": 89,
-        "totalCount": 101,
-        "pendingRecapCount": 1,
+        "totalCount": 102,
+        "pendingRecapCount": 2,
         "cumulativeTestStatus": "Pending"
       },
       {
@@ -409,6 +409,19 @@
       "rootCause": "First answered A (Log-Lin, correct) then switched to B (Lin-Log). Remember Y-then-X naming: Log-Lin (ln Y vs X) straightens exponential constant-% growth; Lin-Log (Y vs ln X) models diminishing returns; Lin-Lin models constant flat-dollar growth.",
       "redoStatusRaw": "Cleared (Redo 2)",
       "status": "CLEARED"
+    },
+    {
+      "id": "2026-12-28-quant-m11-step-16-q3",
+      "date": "2026-12-28",
+      "topicModuleRaw": "Quant M11 (Overfitting & Data Splits)",
+      "subjectId": "quant",
+      "moduleCode": "m11",
+      "subSection": "Overfitting & Data Splits",
+      "source": "Step 16 Q3",
+      "mistakeType": "Concept",
+      "rootCause": "Picked C (tune on vaulted test set) instead of A (Overfitting / high variance). Tiny training error (1.2%) + huge validation error (19.8%) = Overfitting (memorized noise) -> simplify/regularize/add clean data. NEVER tune hyperparameters on the vaulted Test Set!",
+      "redoStatusRaw": "Pending Recap",
+      "status": "ACTIVE"
     }
   ],
   "curriculum": [
