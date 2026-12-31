@@ -1,8 +1,8 @@
 # CFA Level I (May 15, 2027) — Progress Dashboard
 
-- **Current Position:** `Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q4 of 6 (2/3 so far)`
+- **Current Position:** `Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q5 of 6 (2/4 so far)`
 - **Last Completed Step:** `Step 15 — Quant M10: Applications of Simple Linear Regression in Finance (6/8 = 75% incl. 2 redos)`
-- **Spaced-Repetition Counter:** `5 / 5` steps — Deferred by user until right after M11 finishes! (Targets 1 pending trap: Step 12 Q1 sqrt(n) + Modules 7–11 review)
+- **Spaced-Repetition Counter:** `5 / 5` steps — Deferred by user until right after M11 finishes! (Targets 3 pending traps: Step 12 Q1 sqrt(n), Step 16 Q3 Overfitting/Test Set, Step 16 Q4 Precision vs. Recall + Modules 7–11 review)
 - **Post-Trip Warm-Up (Jan 13, 2027):** Scheduled *(after Jan 1 – Jan 12, 2027 trip)*
 - **2027 CFA LES Portal Sync:** Complete (`CFA-27-05-LI` synced 2026-11-28)
 
@@ -18,7 +18,7 @@
 
 | Order | Subject (2027 Name) | 2027 Weight | Target Dates | Micro-Loops Done | Q-Bank Answered | Accuracy % | Cumulative Topic Test |
 | :---: | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| 1 | **Quantitative Methods** | 11% – 14% | Nov 28 – Dec 21 | 14 | 102 | 87% (89/102; 2 pending recap) | Pending |
+| 1 | **Quantitative Methods** | 11% – 14% | Nov 28 – Dec 21 | 14 | 103 | 86% (89/103; 3 pending recap) | Pending |
 | 2 | **Financial Statement Analysis** | 11% – 14% | Dec 22 – Dec 31 & Jan 13 – Jan 21 *(excl. Jan 1–12 trip)* | 0 | 0 | — | Pending |
 | 3 | **Corporate Finance** | 6% – 9% | Jan 22 – Jan 31 | 0 | 0 | — | Pending |
 | 4 | **Equities** | 11% – 14% | Feb 1 – Feb 21 | 0 | 0 | — | Pending |

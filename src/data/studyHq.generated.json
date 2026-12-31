@@ -1,6 +1,6 @@
 {
   "meta": {
-    "syncedAt": "2026-12-31T19:55:52Z",
+    "syncedAt": "2026-12-31T20:01:35Z",
     "examDate": "2027-05-15",
     "term": "CFA-27-05-LI",
     "weeklyPace": "14–16 hrs/week",
@@ -11,7 +11,7 @@
     }
   },
   "progress": {
-    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q4 of 6 (2/3 so far)",
+    "currentPosition": "Step 16 (In Progress) — Quantitative Methods M11: Introduction to Financial Data Science — Q5 of 6 (2/4 so far)",
     "currentSubjectId": "quant",
     "currentModuleCode": "m11",
     "lastCompletedStep": "Step 15 — Quant M10: Applications of Simple Linear Regression in Finance (6/8 = 75% incl. 2 redos)",
@@ -39,12 +39,12 @@
         "weight": "11% – 14%",
         "targetDates": "Nov 28 – Dec 21",
         "microLoopsDone": 14,
-        "qBankAnswered": 102,
-        "accuracyText": "87% (89/102; 2 pending recap)",
-        "accuracyPct": 87,
+        "qBankAnswered": 103,
+        "accuracyText": "86% (89/103; 3 pending recap)",
+        "accuracyPct": 86,
         "correctCount": 89,
-        "totalCount": 102,
-        "pendingRecapCount": 2,
+        "totalCount": 103,
+        "pendingRecapCount": 3,
         "cumulativeTestStatus": "Pending"
       },
       {
@@ -420,6 +420,19 @@
       "source": "Step 16 Q3",
       "mistakeType": "Concept",
       "rootCause": "Picked C (tune on vaulted test set) instead of A (Overfitting / high variance). Tiny training error (1.2%) + huge validation error (19.8%) = Overfitting (memorized noise) -> simplify/regularize/add clean data. NEVER tune hyperparameters on the vaulted Test Set!",
+      "redoStatusRaw": "Pending Recap",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "2026-12-31-quant-m11-step-16-q4",
+      "date": "2026-12-31",
+      "topicModuleRaw": "Quant M11 (Confusion Matrix: Precision & Recall)",
+      "subjectId": "quant",
+      "moduleCode": "m11",
+      "subSection": "Confusion Matrix: Precision & Recall",
+      "source": "Step 16 Q4",
+      "mistakeType": "Concept / Formula (\"no idea\")",
+      "rootCause": "Passed (\"no idea\") on Precision (B: 75.0%) vs. Recall (60.0%). Anchor: Precision = TP/(TP+FP) (\"Of the alarms I sounded, how many were real?\" = 30/40 = 75%); Recall = TP/(TP+FN) (\"Of ALL real defaults out there, how many did I catch?\" = 30/50 = 60%). Accuracy (220/250 = 88%) can mislead on rare events!",
       "redoStatusRaw": "Pending Recap",
       "status": "ACTIVE"
     }
