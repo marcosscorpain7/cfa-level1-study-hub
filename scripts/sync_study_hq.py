@@ -19,7 +19,15 @@ from typing import Any
 
 DEFAULT_STUDY_HQ = Path(r"d:\CFA STUDY MATERIAL-20261031T102634Z-1-001\STUDY_HQ")
 REPO_ROOT = Path(__file__).resolve().parent.parent
+CLOUD_STUDY_HQ = REPO_ROOT / "study_hq"
 DEFAULT_OUT = REPO_ROOT / "src" / "data" / "studyHq.generated.json"
+
+
+def resolve_default_study_hq() -> Path:
+    """Use local workstation STUDY_HQ when present; fall back to repo study_hq/ in cloud sandboxes."""
+    if DEFAULT_STUDY_HQ.is_dir():
+        return DEFAULT_STUDY_HQ
+    return CLOUD_STUDY_HQ
 
 # 10-Subject Alias Lookup Table (SPEC §4.3)
 SUBJECT_ALIAS_PAIRS: list[tuple[str, str]] = [
@@ -696,8 +704,8 @@ def main() -> int:
     parser.add_argument(
         "--study-hq",
         type=Path,
-        default=DEFAULT_STUDY_HQ,
-        help="Path to STUDY_HQ directory",
+        default=resolve_default_study_hq(),
+        help="Path to STUDY_HQ directory (auto-falls back to ./study_hq in cloud environments)",
     )
     parser.add_argument(
         "--out",

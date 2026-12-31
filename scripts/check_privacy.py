@@ -53,9 +53,9 @@ LOCAL_PATH_B64_TOKENS = [
     "Y2ZhIHN0dWR5IG1hdGVyaWFsLw==",
 ]
 
-SCAN_DIRS = ("src", "public", "dist", ".github")
-SCAN_FILES = ("index.html", "package.json", "vite.config.ts", "tsconfig.json")
-ALLOWED_SCAN_EXTS = {".ts", ".tsx", ".json", ".html", ".css", ".yml", ".yaml", ".js"}
+SCAN_DIRS = ("src", "public", "dist", ".github", "study_hq")
+SCAN_FILES = ("index.html", "package.json", "vite.config.ts", "tsconfig.json", "AGENTS.md")
+ALLOWED_SCAN_EXTS = {".ts", ".tsx", ".json", ".html", ".css", ".yml", ".yaml", ".js", ".md"}
 
 IGNORE_WALK_DIRS = {".git", "node_modules", ".vite", "__pycache__"}
 
